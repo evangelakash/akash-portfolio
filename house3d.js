@@ -604,7 +604,7 @@ function registerFrames(root) {
 const COVERS = {
   console: { src: 'console-cover' },
   apb: { src: 'apb-cover' },
-  productstudio: { src: 'product-studio-cover', aspect: 1600 / 1002 },
+  productstudio: { src: 'product-studio-cover' },
   designsystem: { src: 'design-system-poster', video: 'img/covers/design-system-720.mp4' },
 };
 const SCREEN_ASPECT = 16 / 9;
