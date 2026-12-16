@@ -176,22 +176,31 @@
      The two-column pages carry .cs-index in their left column; a page still on the
      old template carries .cs-rail. The same spy drives whichever one is there. */
   var rail = document.querySelector('.cs-index') || document.querySelector('.cs-rail');
-  if (rail && 'IntersectionObserver' in window) {
+  if (rail) {
     var links = [].slice.call(rail.querySelectorAll('a'));
     var secs  = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (!e.isIntersecting) return;
-        var i = secs.indexOf(e.target);
-        links.forEach(function(l, k){
-          l.classList.toggle('is-here', k === i);
-          /* the tick said "you are here" to sighted users only */
-          if (k === i) l.setAttribute('aria-current', 'true');
-          else l.removeAttribute('aria-current');
-        });
+    /* The current section is the last one whose top has passed the middle of the screen, or
+       the first. It used to be whichever section last crossed a band across the middle, and a
+       fast jump (Home, "Back to top") crosses nothing, so the highlight stayed where it was.
+       Read on scroll, at most once a frame. */
+    var here = -1, queued = false;
+    var spy = function(){
+      queued = false;
+      var line = innerHeight / 2, i = 0;
+      secs.forEach(function(s, k){ if (s && s.getBoundingClientRect().top <= line) i = k; });
+      if (i === here) return;
+      here = i;
+      links.forEach(function(l, k){
+        l.classList.toggle('is-here', k === i);
+        /* the tick said "you are here" to sighted users only */
+        if (k === i) l.setAttribute('aria-current', 'true');
+        else l.removeAttribute('aria-current');
       });
-    }, { rootMargin: '-45% 0px -45% 0px' });
-    secs.forEach(function(s){ if (s) io.observe(s); });
+    };
+    var queueSpy = function(){ if (!queued) { queued = true; requestAnimationFrame(spy); } };
+    addEventListener('scroll', queueSpy, { passive: true });
+    addEventListener('resize', queueSpy, { passive: true });
+    spy();
   }
 
   /* ---- s15 prompt demo: the process assembles while you read ----
