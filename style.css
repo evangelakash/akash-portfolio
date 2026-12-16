@@ -1936,10 +1936,6 @@ h1,h2,h3,h4,.ui{ font-family:var(--sans); font-weight:500; letter-spacing:-.02em
   margin-top:clamp(var(--s-10),4vw,var(--s-13)); padding-top:clamp(var(--s-8),3vw,var(--s-10));
   border-top:1px solid var(--m-500);
 }
-.cs-sub__n{
-  display:block; margin:0 0 var(--s-3); font-family:var(--mono); font-size:var(--fs-1);
-  font-weight:500; letter-spacing:.14em; color:var(--t-low);
-}
 .cs-sub__title{
   margin:0 0 var(--s-4); max-width:30ch; text-wrap:balance;
   font-size:clamp(var(--fs-7),2vw,var(--fs-8)); line-height:1.2; letter-spacing:-.02em;
@@ -2049,7 +2045,6 @@ html:has(.cs-lightbox[open]){ overflow:hidden; }
 .cs-page .cs-index a{
   font-family:var(--sans); font-size:var(--fs-2); font-weight:500; letter-spacing:.06em;
 }
-.cs-page .cs-sub__n{ font-family:var(--sans); font-size:var(--fs-2); font-weight:500; letter-spacing:.02em; }
 .cs-page .cs-index a{ color:var(--t-low); }
 .cs-page .cs-index a:hover,
 .cs-page .cs-index a.is-here{ color:var(--t-hi); }
