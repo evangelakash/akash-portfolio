@@ -26,7 +26,7 @@
 <meta name="twitter:image" content="https://evangelakash.github.io/akash-portfolio/og-cover.png">
 <link rel="preload" href="fonts/Sora-300-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/Literata-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=65">
+<link rel="stylesheet" href="style.css?v=66">
 <script>document.documentElement.className+=" js";</script>
 <script>
 /* keeps the heavy files (the 3D house above all) on disk between visits; this host expires them in ten minutes */
@@ -64,74 +64,69 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
           <a href="index.html#about">About</a>
           <a href="index.html#contact">Contact</a>
           <a href="#top">Top of case study</a>
+          <a class="nav__sheet-narrow" href="https://www.linkedin.com/in/evangelakash" target="_blank" rel="noopener">LinkedIn &#8599;</a>
         </div>
       </details>
   </div>
 </header>
 
-<nav class="cs-rail" aria-label="Sections">
-  <ol>
-      <li class="cs-rail__grp" aria-hidden="true"><span class="cs-rail__label">The product</span></li>
-      <li><a href="#s01" class="is-here"><span class="cs-rail__label">Why a process builder</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li class="cs-rail__grp" aria-hidden="true"><span class="cs-rail__label">Four decisions</span></li>
-      <li><a href="#s03"><span class="cs-rail__label">One canvas</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s04"><span class="cs-rail__label">Logic, plain controls</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s05"><span class="cs-rail__label">Review as repair</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s06"><span class="cs-rail__label">Merge or fail</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li class="cs-rail__grp" aria-hidden="true"><span class="cs-rail__label">Running it</span></li>
-      <li><a href="#s07"><span class="cs-rail__label">Watching a run</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s08"><span class="cs-rail__label">The client came back</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s09"><span class="cs-rail__label">What isn&rsquo;t built yet</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-  </ol>
-</nav>
-
 <main id="main" tabindex="-1">
 
-<section class="cs-hero">
-  <div class="container">
-    <h1 class="cs-hero__title reveal" style="--d:80ms">Agentic Process Builder</h1>
-    <p class="cs-hero__dek reveal" style="--d:160ms">Reviewing an AI process is close to useless if the only thing you can say is no. APB lets the reviewer name the step that went wrong, re-steer it, and run it again.</p>
+<div class="container cs-layout">
 
-    <dl class="cs-meta reveal" style="--d:240ms">
-      <div><dt>Project</dt><dd>Inside Enterprise Console &middot; May 2026 &ndash; present</dd></div>
-      <div><dt>My role</dt><dd>Sole designer &middot; IA, canvas, process logic, review model</dd></div>
-      <div><dt>Team</dt><dd>One business analyst, one dev architect, director reviewing</dd></div>
-      <div><dt>Scope</dt><dd>22 user stories &middot; 7 logic types &middot; one canvas</dd></div>
-      <div><dt>Status</dt><dd>Proof of concept shipped &middot; logic layer in development</dd></div>
-      <div><dt>Proof</dt><dd>A client used the simple version and came back for this logic layer</dd></div>
-    </dl>
+<div class="cs-aside">
+  <header class="cs-info">
+    <p class="cs-info__type reveal">Product design &middot; Inside Enterprise Console</p>
+    <h1 class="cs-info__title reveal" style="--d:80ms">Agentic Process Builder</h1>
+    <p class="cs-info__dek reveal" style="--d:160ms">APB lets the reviewer name the step that went wrong, re-steer it, and run it again.</p>
+    <ul class="chips reveal" style="--d:200ms" aria-label="Tags">
+      <li class="chip tbd">[TAGS]</li>
+    </ul>
+  </header>
+  <nav class="cs-index reveal" style="--d:240ms" aria-label="On this page">
+    <ol>
+      <li><a href="#overview" class="is-here" aria-current="true">Overview</a></li>
+      <li><a href="#problem">Problem</a></li>
+      <li><a href="#decisions">Decisions</a></li>
+      <li><a href="#final-design">Final design</a></li>
+      <li><a href="#impact">Impact</a></li>
+      <li><a href="#whats-next">What&rsquo;s next</a></li>
+    </ol>
+  </nav>
+</div>
 
-    <figure class="cs-shot cs-shot--hero cs-shot--bare reveal" style="--d:320ms">
-  <picture><source type="image/webp" srcset="img/covers/apb-macbook-700.webp 700w, img/covers/apb-macbook-1100.webp 1100w, img/covers/apb-macbook-1600.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="957" style="--ar:1600/957" src="img/covers/apb-macbook.png" alt="A process on the APB canvas: a start node, a generated agent, an existing agent, a split into four agents, a merge and a human review step." loading="lazy" decoding="async"></picture>
+<div class="cs-main">
+
+<figure class="cs-shot cs-shot--hero cs-shot--bare reveal" style="--d:120ms">
+  <picture><source type="image/webp" srcset="img/covers/apb-macbook-700.webp 700w, img/covers/apb-macbook-1100.webp 1100w, img/covers/apb-macbook-1600.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="957" style="--w:1600px;--ar:1600/957" src="img/covers/apb-macbook.png" alt="A process on the APB canvas: a start node, a generated agent, an existing agent, a split into four agents, a merge and a human review step." decoding="async"></picture>
 </figure>
 
-    <section class="cs-tldr reveal" style="--d:400ms" aria-label="Summary">
-      <h2>The whole thing, in six lines</h2>
-      <ol>
-        <li><p>Console could build an agent. It could not build a <b>process</b>, and teams wanted a whole module automated.</p></li>
-        <li><p><b>I designed APB alone</b>: agents, workflows and logic on one canvas, so a process gets composed instead of coded.</p></li>
-        <li><p>The logic came as a <b>client requirement</b>: split, merge, routing, parallel execution. Real rigour, configured with dropdowns.</p></li>
-        <li><p>Review started as the builder checking their own output, which is <b>a build step wearing review&rsquo;s clothes</b>.</p></li>
-        <li><p><b>I proposed three changes; all three became requirements.</b> The reviewer now names the step that failed, re-steers it, and re-runs.</p></li>
-        <li><p>Three attempts, then the run fails. A simple version shipped, and the client came back asking for <b>exactly this logic layer</b>.</p></li>
-      </ol>
-    </section>
+<dl class="cs-details reveal" style="--d:200ms">
+  <div><dt>Role</dt><dd>Sole designer &middot; IA, canvas, process logic, review model</dd></div>
+  <div><dt>Team</dt><dd>One business analyst, one dev architect, director reviewing</dd></div>
+  <div><dt>Timeline</dt><dd>May 2026 &ndash; present</dd></div>
+  <div><dt>Tools</dt><dd><span class="tbd">[TOOLS]</span></dd></div>
+  <div><dt>Status</dt><dd>Proof of concept shipped &middot; logic layer in development</dd></div>
+</dl>
 
-    <nav class="cs-map reveal" style="--d:480ms" aria-label="What the rest of this page covers">
-      <p class="cs-map__lead">That is the whole project. The rest is how each part was decided, and what it cost.</p>
-      <ol>
-        <li><a href="#s01"><b>The product</b><span>Why Console needed a process layer, and the two roles it has to serve</span><i>1 section</i></a></li>
-        <li><a href="#s03"><b>Four decisions</b><span>The canvas, the logic vocabulary, the review model, and the merge</span><i>4 sections</i></a></li>
-        <li><a href="#s07"><b>Running it</b><span>How a run is watched, where the work stands, and what isn&rsquo;t built</span><i>3 sections</i></a></li>
-      </ol>
-    </nav>
-  </div>
+<section class="cs-sec" id="overview">
+<h2 class="cs-sec__label reveal">Overview</h2>
+<p class="cs-sec__point reveal">Reviewing an AI process is close to useless if the only thing you can say is no.</p>
+<ol class="cs-overview reveal">
+  <li><p>Console could build an agent. It could not build a <b>process</b>, and teams wanted a whole module automated.</p></li>
+  <li><p><b>I designed APB alone</b>: agents, workflows and logic on one canvas, so a process gets composed instead of coded.</p></li>
+  <li><p><b>I proposed three changes to the review model; all three became requirements.</b> A simple version shipped, and the client came back asking for <b>exactly this logic layer</b>.</p></li>
+</ol>
+<div class="cs-unit reveal">
+<span class="cs-unit__label">Scope</span>
+<p>22 user stories &middot; 7 logic types &middot; one canvas</p>
+</div>
 </section>
 
-<section class="cs-sec" id="s01">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Why a process builder at all</h2>
-    <p class="cs-sec__lede reveal">Console could build an agent. It could not build a process.</p>
+<section class="cs-sec" id="problem">
+<h2 class="cs-sec__label reveal">Problem</h2>
+<p class="cs-sec__point reveal">Why a process builder at all</p>
+<p class="cs-sec__lede reveal">Console could build an agent. It could not build a process.</p>
 <div class="cs-unit reveal">
 <p>Console chained agents into pipelines, which answers one question: run this task with AI. Teams arrived with a different one.</p>
 </div>
@@ -143,13 +138,16 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 <span class="cs-unit__label">Two people, not one</span>
 <p>The flow designer composes on the canvas. The reviewer is a subject matter expert who can tell whether a fraud assessment holds up, and may never open the canvas.</p>
 </div>
-  </div>
 </section>
 
-<section class="cs-sec cs-sec--band" id="s03">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Decision: one canvas, extended</h2>
-    <p class="cs-sec__lede reveal">A separate process editor would have been two products pretending to be one.</p>
+<section class="cs-sec" id="decisions">
+<h2 class="cs-sec__label reveal">Decisions</h2>
+<p class="cs-sec__point reveal">Four decisions: the canvas, the logic vocabulary, the review model, and the merge.</p>
+
+<div class="cs-sub" id="decision-1">
+<span class="cs-sub__n reveal" aria-hidden="true">01</span>
+<h3 class="cs-sub__title reveal">One canvas, extended</h3>
+<p class="cs-sec__lede reveal">A separate process editor would have been two products pretending to be one.</p>
 <div class="cs-unit reveal">
 <p>The obvious path was a new surface with its own vocabulary, on the reasoning that a process is a bigger thing than a pipeline. I extended Console&rsquo;s existing canvas instead.</p>
 <figure class="sketch csw" aria-labelledby="d1cap">
@@ -207,7 +205,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 <div class="cs-unit reveal">
 <p>Agents, workflows and logic compose on the same canvas, and the rail carries what you already own, then the logic, then start, end and human review.</p>
 <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/apb/apb-canvas-library-700.webp 700w, img/apb/apb-canvas-library-1100.webp 1100w, img/apb/apb-canvas-library-1600.webp 1600w" sizes="(min-width:1360px) min(1112px, 1600px), min(92vw, 1600px)"><img width="1600" height="1044" src="img/apb/apb-canvas-library.png" alt="The APB canvas inside Console with the library open: artefacts you own, logic, and building blocks." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/apb/apb-canvas-library-700.webp 700w, img/apb/apb-canvas-library-1100.webp 1100w, img/apb/apb-canvas-library-1600.webp 1600w" sizes="(min-width:1100px) min(790px, 1600px), min(92vw, 1600px)"><img style="--w:1600px;--ar:1600/1044" width="1600" height="1044" src="img/apb/apb-canvas-library.png" alt="The APB canvas inside Console with the library open: artefacts you own, logic, and building blocks." loading="lazy" decoding="async"></picture>
   <figcaption>One canvas, inside Console&rsquo;s Build section.</figcaption>
 </figure>
 </div>
@@ -217,7 +215,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
     <p>Editing an agent opens Console&rsquo;s own screen and approval flow, rather than a second editor that would drift from the first inside a quarter. Once it has passed approval, the same panel offers Clone instead of Edit.</p>
   </div>
   <figure>
-    <picture><source type="image/webp" srcset="img/apb/apb-agent-panel.webp"><img width="393" height="870" src="img/apb/apb-agent-panel.png" alt="A generated agent&rsquo;s panel, open as a draft: overview, knowledge base, guardrails, behaviour, tools, and Edit and Run at the foot." loading="lazy" decoding="async"></picture>
+    <picture><source type="image/webp" srcset="img/apb/apb-agent-panel.webp"><img style="--w:393px;--ar:393/870" width="393" height="870" src="img/apb/apb-agent-panel.png" alt="A generated agent&rsquo;s panel, open as a draft: overview, knowledge base, guardrails, behaviour, tools, and Edit and Run at the foot." loading="lazy" decoding="async"></picture>
   </figure>
 </div>
 <div class="cs-note reveal">
@@ -227,13 +225,12 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 <div class="cs-unit reveal">
 <p>What it bought: anyone who can build an agent in Console already knows how to build a process.</p>
 </div>
-  </div>
-</section>
+</div>
 
-<section class="cs-sec" id="s04">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Decision: real process logic, configured with dropdowns</h2>
-    <p class="cs-sec__lede reveal">The client asked for process logic. Process logic is not a beginner&rsquo;s tool.</p>
+<div class="cs-sub" id="decision-2">
+<span class="cs-sub__n reveal" aria-hidden="true">02</span>
+<h3 class="cs-sub__title reveal">Real process logic, configured with dropdowns</h3>
+<p class="cs-sec__lede reveal">The client asked for process logic. Process logic is not a beginner&rsquo;s tool.</p>
 <div class="cs-unit reveal">
 <p>Split, merge, if-else, multi-way switch, pattern matching, predicate routing, parallel execution: a client requirement, and the grammar of BPMN.</p>
 </div>
@@ -245,7 +242,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
         <p class="cs-cap">Which agents it feeds, how work is distributed, what happens on failure.</p>
       </div>
   <figure>
-    <picture><source type="image/webp" srcset="img/apb/apb-split-panel.webp"><img width="393" height="870" src="img/apb/apb-split-panel.png" alt="The split configuration panel: agents to configure, distribution strategy, failure behaviour and logic." loading="lazy" decoding="async"></picture>
+    <picture><source type="image/webp" srcset="img/apb/apb-split-panel.webp"><img style="--w:393px;--ar:393/870" width="393" height="870" src="img/apb/apb-split-panel.png" alt="The split configuration panel: agents to configure, distribution strategy, failure behaviour and logic." loading="lazy" decoding="async"></picture>
   </figure>
 </div>
 <div class="cs-side reveal">
@@ -256,7 +253,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
         <p class="cs-cap">The same panel, mid-run.</p>
       </div>
   <figure>
-    <picture><source type="image/webp" srcset="img/apb/apb-split-branches.webp"><img width="393" height="870" src="img/apb/apb-split-branches.png" alt="The same split panel during a run, each branch reporting its own status." loading="lazy" decoding="async"></picture>
+    <picture><source type="image/webp" srcset="img/apb/apb-split-branches.webp"><img style="--w:393px;--ar:393/870" width="393" height="870" src="img/apb/apb-split-branches.png" alt="The same split panel during a run, each branch reporting its own status." loading="lazy" decoding="async"></picture>
   </figure>
 </div>
 <div class="cs-note reveal">
@@ -266,13 +263,12 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 <div class="cs-unit reveal">
 <p>The client did not ask for a simpler tool. They asked for a real one a non-technical person could operate, and only the second request is difficult.</p>
 </div>
-  </div>
-</section>
+</div>
 
-<section class="cs-sec cs-sec--band" id="s05">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Decision: review is a repair, not a gate</h2>
-    <p class="cs-sec__lede reveal">In May, the human in the loop was the person who built the flow, checking their own output.</p>
+<div class="cs-sub" id="decision-3">
+<span class="cs-sub__n reveal" aria-hidden="true">03</span>
+<h3 class="cs-sub__title reveal">Review is a repair, not a gate</h3>
+<p class="cs-sec__lede reveal">In May, the human in the loop was the person who built the flow, checking their own output.</p>
 <div class="cs-unit reveal">
 <p>It passed testing because the builder already knew what the output was supposed to be, which is exactly what a real reviewer lacks.</p>
 </div>
@@ -316,39 +312,39 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
     </figure>
 <div class="cs-side reveal">
   <div class="cs-side__text">
-    <h3>Assign someone who can actually judge it</h3>
+    <h4>Assign someone who can actually judge it</h4>
     <p>A reviewer and a backup, chosen for domain knowledge rather than proximity to the build, with a reminder if the task sits unattended.</p>
   </div>
   <figure>
-    <picture><source type="image/webp" srcset="img/apb/apb-checkpoint.webp"><img width="393" height="870" src="img/apb/apb-checkpoint.png" alt="The checkpoint panel: name, description, supporting files, two assignees, retry count and reminder." loading="lazy" decoding="async"></picture>
+    <picture><source type="image/webp" srcset="img/apb/apb-checkpoint.webp"><img style="--w:393px;--ar:393/870" width="393" height="870" src="img/apb/apb-checkpoint.png" alt="The checkpoint panel: name, description, supporting files, two assignees, retry count and reminder." loading="lazy" decoding="async"></picture>
   </figure>
 </div>
 <div class="cs-unit reveal">
-<h3>Give them enough to judge with</h3>
+<h4>Give them enough to judge with</h4>
 <p>The checkpoint carries what the reviewer judges against. Without that an expert is guessing, and a guessing reviewer approves.</p>
 <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/apb/apb-review-read-700.webp 700w, img/apb/apb-review-read.webp 984w" sizes="(min-width:1360px) min(1112px, 984px), min(92vw, 984px)"><img width="984" height="766" src="img/apb/apb-review-read.png" alt="The review screen: the step output beside its supporting documents, editable in place." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/apb/apb-review-read-700.webp 700w, img/apb/apb-review-read.webp 984w" sizes="(min-width:1100px) min(790px, 984px), min(92vw, 984px)"><img style="--w:984px;--ar:984/766" width="984" height="766" src="img/apb/apb-review-read.png" alt="The review screen: the step output beside its supporting documents, editable in place." loading="lazy" decoding="async"></picture>
   <figcaption>The reviewer reads the output next to its supporting documents, and can correct it in place.</figcaption>
 </figure>
 </div>
 <div class="cs-unit reveal">
-<h3>Let them fix the cause, not refuse the symptom</h3>
+<h4>Let them fix the cause, not refuse the symptom</h4>
 <p>A reviewer can usually tell which step produced a bad output, and the old model gave them nowhere to put that. So instead of approve or reject, they pick that step and re-prompt it.</p>
 <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/apb/apb-review-pick-700.webp 700w, img/apb/apb-review-pick.webp 984w" sizes="(min-width:1360px) min(1112px, 984px), min(92vw, 984px)"><img width="984" height="766" src="img/apb/apb-review-pick.png" alt="The retry form: choose the agent or workflow to retry, and write a prompt for that step." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/apb/apb-review-pick-700.webp 700w, img/apb/apb-review-pick.webp 984w" sizes="(min-width:1100px) min(790px, 984px), min(92vw, 984px)"><img style="--w:984px;--ar:984/766" width="984" height="766" src="img/apb/apb-review-pick.png" alt="The retry form: choose the agent or workflow to retry, and write a prompt for that step." loading="lazy" decoding="async"></picture>
   <figcaption>Retry names a step: pick the one that caused the problem, tell it what was wrong, run it again.</figcaption>
 </figure>
 </div>
 <div class="cs-unit reveal">
-<h3>Three attempts, and then a real ending</h3>
+<h4>Three attempts, and then a real ending</h4>
 <p>Inside three the reviewer approves or rejects, because a third bad output is a decision, not a fourth try. Rejecting fails the run, and recovery is deliberately somebody else&rsquo;s job.</p>
 <div class="cs-pair reveal">
   <figure>
-    <picture><source type="image/webp" srcset="img/apb/apb-review-again-700.webp 700w, img/apb/apb-review-again.webp 984w" sizes="(min-width:1360px) min(1112px, 984px), min(92vw, 984px)"><img width="984" height="766" src="img/apb/apb-review-again.png" alt="The re-run output returning to the same reviewer." loading="lazy" decoding="async"></picture>
+    <picture><source type="image/webp" srcset="img/apb/apb-review-again-700.webp 700w, img/apb/apb-review-again.webp 984w" sizes="(min-width:1100px) min(790px, 984px), min(92vw, 984px)"><img style="--w:984px;--ar:984/766" width="984" height="766" src="img/apb/apb-review-again.png" alt="The re-run output returning to the same reviewer." loading="lazy" decoding="async"></picture>
     <figcaption>The step runs again, and its output comes back to the same reviewer.</figcaption>
   </figure>
   <figure>
-    <picture><source type="image/webp" srcset="img/apb/apb-review-ok-700.webp 700w, img/apb/apb-review-ok.webp 984w" sizes="(min-width:1360px) min(1112px, 984px), min(92vw, 984px)"><img width="984" height="766" src="img/apb/apb-review-ok.png" alt="The approved state, with the run carrying on from the checkpoint." loading="lazy" decoding="async"></picture>
+    <picture><source type="image/webp" srcset="img/apb/apb-review-ok-700.webp 700w, img/apb/apb-review-ok.webp 984w" sizes="(min-width:1100px) min(790px, 984px), min(92vw, 984px)"><img style="--w:984px;--ar:984/766" width="984" height="766" src="img/apb/apb-review-ok.png" alt="The approved state, with the run carrying on from the checkpoint." loading="lazy" decoding="async"></picture>
     <figcaption>Approved, and the run carries on from the checkpoint.</figcaption>
   </figure>
 </div>
@@ -360,13 +356,16 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <b>Why the cap</b>
   <p>An unbounded retry is a loop with a person inside it. Three is enough to correct a step, and few enough that a broken one reaches someone who can change the flow.</p>
 </div>
-  </div>
-</section>
+<div class="cs-note reveal">
+  <b>How the review model was checked</b>
+  <p class="tbd">[REVIEW CHECK: two or three sentences on how the review model was checked, by whom, and what changed because of it]</p>
+</div>
+</div>
 
-<section class="cs-sec" id="s06">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Decision: a merge either validates or it fails</h2>
-    <p class="cs-sec__lede reveal">Parallel branches that quietly drop a result are worse than parallel branches that stop.</p>
+<div class="cs-sub" id="decision-4">
+<span class="cs-sub__n reveal" aria-hidden="true">04</span>
+<h3 class="cs-sub__title reveal">A merge either validates or it fails</h3>
+<p class="cs-sec__lede reveal">Parallel branches that quietly drop a result are worse than parallel branches that stop.</p>
 <div class="cs-unit reveal">
 <p>When a split fans work out to four agents and a merge brings it back, the merge is where trust is won or lost.</p>
 <figure class="sketch csw" aria-labelledby="d3cap">
@@ -423,7 +422,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
     <p>A merge waits for every required branch and checks each output for completeness and schema validity. Anything corrupt is excluded with its reason shown rather than swallowed.</p>
   </div>
   <figure>
-    <picture><source type="image/webp" srcset="img/apb/apb-merge-panel.webp"><img width="393" height="870" src="img/apb/apb-merge-panel.png" alt="The merge configuration panel: branches to wait for, how outputs combine, what a failure does." loading="lazy" decoding="async"></picture>
+    <picture><source type="image/webp" srcset="img/apb/apb-merge-panel.webp"><img style="--w:393px;--ar:393/870" width="393" height="870" src="img/apb/apb-merge-panel.png" alt="The merge configuration panel: branches to wait for, how outputs combine, what a failure does." loading="lazy" decoding="async"></picture>
   </figure>
 </div>
 <div class="cs-side reveal">
@@ -432,7 +431,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
     <p>When a branch does fail, the designer has already chosen what happens: aggregate what arrived, retry and continue, or fail the aggregation.</p>
   </div>
   <figure>
-    <picture><source type="image/webp" srcset="img/apb/apb-merge-failed.webp"><img width="393" height="870" src="img/apb/apb-merge-failed.png" alt="The merge panel during a run, showing a failed branch with its reason." loading="lazy" decoding="async"></picture>
+    <picture><source type="image/webp" srcset="img/apb/apb-merge-failed.webp"><img style="--w:393px;--ar:393/870" width="393" height="870" src="img/apb/apb-merge-failed.png" alt="The merge panel during a run, showing a failed branch with its reason." loading="lazy" decoding="async"></picture>
   </figure>
 </div>
 <div class="cs-note reveal">
@@ -440,13 +439,13 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <p>There is no fast, best-effort merge. The gates apply even when a user would rather have a rough answer now and clean it up later.</p>
   <p>The product is sold on output you can act on without checking the working, and a merge that silently drops a branch would end that in one incident.</p>
 </div>
-  </div>
+</div>
 </section>
 
-<section class="cs-sec cs-sec--band" id="s07">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Watching a run</h2>
-    <p class="cs-sec__lede reveal">The output of a long run is an infinite scroll. Something has to be the way in.</p>
+<section class="cs-sec" id="final-design">
+<h2 class="cs-sec__label reveal">Final design</h2>
+<p class="cs-sec__point reveal">Watching a run</p>
+<p class="cs-sec__lede reveal">The output of a long run is an infinite scroll. Something has to be the way in.</p>
 <div class="cs-side reveal">
   <div class="cs-side__text">
     <span class="cs-unit__label">A table of contents for a stream</span>
@@ -455,14 +454,14 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
         <p class="cs-cap">Where am I, what is happening, show me that one: answered in the same column.</p>
       </div>
   <figure>
-    <picture><source type="image/webp" srcset="img/apb/apb-activity-bar.webp"><img width="279" height="757" src="img/apb/apb-activity-bar.png" alt="The activity bar down the left of a running process, each step with a live status." loading="lazy" decoding="async"></picture>
+    <picture><source type="image/webp" srcset="img/apb/apb-activity-bar.webp"><img style="--w:279px;--ar:279/757" width="279" height="757" src="img/apb/apb-activity-bar.png" alt="The activity bar down the left of a running process, each step with a live status." loading="lazy" decoding="async"></picture>
   </figure>
 </div>
 <div class="cs-unit reveal">
 <span class="cs-unit__label">What a run costs</span>
 <p>Status, tokens, cost and duration per node. The figures here are demo values.</p>
 <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/apb/apb-monitor-table-700.webp 700w, img/apb/apb-monitor-table.webp 1253w" sizes="(min-width:1360px) min(1112px, 1253px), min(92vw, 1253px)"><img width="1253" height="591" src="img/apb/apb-monitor-table.png" alt="The monitor tab: a table of nodes with status, tokens, cost and duration." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/apb/apb-monitor-table-700.webp 700w, img/apb/apb-monitor-table.webp 1253w" sizes="(min-width:1100px) min(790px, 1253px), min(92vw, 1253px)"><img style="--w:1253px;--ar:1253/591" width="1253" height="591" src="img/apb/apb-monitor-table.png" alt="The monitor tab: a table of nodes with status, tokens, cost and duration." loading="lazy" decoding="async"></picture>
   <figcaption>Monitor: every node with its own status, tokens, cost and duration.</figcaption>
 </figure>
 </div>
@@ -472,16 +471,15 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
     <p>Inputs are set node by node, against a blueprint of the process.</p>
   </div>
   <figure>
-    <picture><source type="image/webp" srcset="img/apb/apb-input-form.webp"><img width="511" height="754" src="img/apb/apb-input-form.png" alt="The input tab: a form for setting each node&rsquo;s input before a run." loading="lazy" decoding="async"></picture>
+    <picture><source type="image/webp" srcset="img/apb/apb-input-form.webp"><img style="--w:511px;--ar:511/754" width="511" height="754" src="img/apb/apb-input-form.png" alt="The input tab: a form for setting each node&rsquo;s input before a run." loading="lazy" decoding="async"></picture>
   </figure>
 </div>
-  </div>
 </section>
 
-<section class="cs-sec" id="s08">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">The client came back</h2>
-    <p class="cs-sec__lede reveal">A simple version shipped. What came back was a request for the hard part.</p>
+<section class="cs-sec" id="impact">
+<h2 class="cs-sec__label reveal">Impact</h2>
+<p class="cs-sec__point reveal">The client came back</p>
+<p class="cs-sec__lede reveal">A simple version shipped. What came back was a request for the hard part.</p>
 <div class="cs-unit reveal">
 <p>The first release was a proof of concept without the logic layer. It went to a financial services client, and what came back was a list of what they wanted next: branching, parallel execution, routing.</p>
 </div>
@@ -493,13 +491,12 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <b>No adoption figure</b>
   <p>This version is not in front of users yet, so there is nothing to report. A client asking for precisely the layer being built is the closest thing to validation there is before a launch.</p>
 </div>
-  </div>
 </section>
 
-<section class="cs-sec cs-sec--band" id="s09">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">What isn&rsquo;t built yet</h2>
-    <p class="cs-sec__lede reveal">The design is ahead of the build, and some of it has not been tested by anybody.</p>
+<section class="cs-sec" id="whats-next">
+<h2 class="cs-sec__label reveal">What&rsquo;s next</h2>
+<p class="cs-sec__point reveal">What isn&rsquo;t built yet</p>
+<p class="cs-sec__lede reveal">The design is ahead of the build, and some of it has not been tested by anybody.</p>
 <div class="cs-unit reveal">
 <p>Three surfaces are specified and not prototyped: the fan-in result view, the approval history screen, and the routing observability page. Each has acceptance criteria; none has been in front of a user.</p>
 </div>
@@ -511,8 +508,10 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <b>Push on this one</b>
   <p>The part I’d most like to be pushed on is the review model, and the three-attempt cap in particular. It was a judgement call, and I can show the working.</p>
 </div>
-  </div>
 </section>
+
+</div>
+</div>
 
 <section class="cs-next reveal" aria-label="Next case study">
   <div class="container">
@@ -552,7 +551,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   </div>
 </footer>
 
-<script src="motion.js?v=30"></script>
+<script src="motion.js?v=31"></script>
 <script type="module" src="sound.js?v=3"></script>
 </body>
 </html>

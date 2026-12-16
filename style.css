@@ -1816,3 +1816,217 @@ h1,h2,h3,h4,.ui{ font-family:var(--sans); font-weight:500; letter-spacing:-.02em
 @media (max-width:560px){
   .music-toggle{ height:36px; padding:0 10px 0 6px; }
 }
+
+/* ===================================================================
+   CASE STUDY LAYOUT: two columns
+   Left, about a quarter of the width and sticky: what the project is
+   (type, title, one line, tags) and an index of the sections that
+   follows the reader down the page. Right: the hero, the details row,
+   then the sections in a fixed order (Overview, Problem, Research,
+   Decisions, Final design, Impact, What's next).
+   Every rule is scoped to .cs-layout, so a page still on the old
+   template is untouched by it.
+   Below 1100px it is one column: the project block sits above the
+   hero and the index is left out, the same call the old chapter map
+   made on phones.
+   =================================================================== */
+.cs-layout{
+  display:grid; grid-template-columns:minmax(0,1fr); gap:var(--s-9);
+  padding-block:clamp(var(--s-9),5vw,var(--s-13)) clamp(var(--s-12),6vw,var(--s-16));
+}
+@media (min-width:1100px){
+  .cs-layout{
+    grid-template-columns:minmax(0,25fr) minmax(0,75fr);
+    column-gap:clamp(var(--s-10),4vw,var(--s-15)); align-items:start;
+  }
+}
+
+/* ---- the left column ---- */
+.cs-aside{ display:flex; flex-direction:column; gap:var(--s-8); min-width:0; }
+@media (min-width:1100px){
+  .cs-aside{
+    position:sticky; top:calc(var(--nav-h) + var(--s-8)); align-self:start;
+    /* On a short screen the column scrolls inside itself rather than hiding the index's foot.
+       The padding gives keyboard focus rings room inside that scroll box. */
+    max-height:calc(100vh - var(--nav-h) - var(--s-8) - var(--s-6));
+    overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin;
+    padding:6px; margin:-6px;
+  }
+}
+.cs-info__type{
+  margin:0 0 var(--s-4); font-family:var(--mono); font-size:var(--fs-1); font-weight:500;
+  letter-spacing:.14em; text-transform:uppercase; color:var(--t-low); line-height:1.6;
+}
+.cs-info__title{
+  margin:0; font-size:clamp(var(--fs-10),7vw,var(--fs-13)); line-height:1.06;
+  letter-spacing:-.028em; text-wrap:balance;
+}
+.cs-info__dek{
+  margin:var(--s-4) 0 0; max-width:46ch;
+  font-size:clamp(var(--fs-5),2vw,var(--fs-6)); line-height:1.5; color:var(--t-mid);
+}
+.cs-info .chips{ margin-top:var(--s-5); }
+@media (min-width:1100px){
+  .cs-info__title{ font-size:var(--fs-9); line-height:1.12; }
+  .cs-info__dek{ font-size:var(--fs-4); line-height:1.55; }
+}
+
+/* the index: the old rail's tick, now beside a name you can read */
+.cs-index{ border-top:1px solid var(--m-500); padding-top:var(--s-5); }
+.cs-index ol{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:2px; }
+.cs-index a{
+  display:flex; align-items:center; gap:var(--s-3); min-height:32px; padding:var(--s-1) 0;
+  font-family:var(--mono); font-size:var(--fs-2); font-weight:500; letter-spacing:.1em;
+  text-transform:uppercase; text-decoration:none; color:var(--t-mid);
+  transition:color .25s var(--ease);
+}
+.cs-index a::before{
+  content:""; display:block; flex:none; width:20px; height:2px; background:var(--m-400);
+  transform:scaleX(.5); transform-origin:left center;
+  transition:transform .25s var(--ease), background .25s var(--ease);
+}
+.cs-index a:hover{ color:var(--t-hi); }
+.cs-index a:hover::before{ background:var(--t-mid); transform:scaleX(.75); }
+.cs-index a.is-here{ color:var(--t-hi); }
+.cs-index a.is-here::before{ background:var(--t-hi); transform:none; }
+@media (max-width:1099px){ .cs-index{ display:none; } }
+@media (prefers-reduced-motion:reduce){ .cs-index a, .cs-index a::before{ transition:none; } }
+
+/* ---- the right column ---- */
+.cs-main{ min-width:0; }
+.cs-layout .cs-shot--hero{ margin:0; max-width:none; }
+
+/* Role, Team, Timeline, Tools, Status: three to a row in the reading column */
+.cs-details{
+  display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));
+  gap:var(--s-6) var(--gap); margin:var(--s-9) 0 0; padding-top:var(--s-7);
+  border-top:1px solid var(--m-500);
+}
+.cs-details div{ display:flex; flex-direction:column; gap:var(--s-2); min-width:0; }
+.cs-details dt{
+  margin:0; font-family:var(--mono); font-size:var(--fs-1); letter-spacing:.14em;
+  text-transform:uppercase; color:var(--t-low);
+}
+.cs-details dd{ margin:0; font-family:var(--sans); font-size:var(--fs-4); font-weight:500; line-height:1.45; }
+
+/* a section: plain name in mono, then the one sentence that says what it is for */
+.cs-layout .cs-sec{
+  padding:clamp(var(--s-12),6vw,var(--s-16)) 0 0; border-top:0; background:none;
+  scroll-margin-top:calc(var(--nav-h) + var(--s-6));
+}
+.cs-sec__label{
+  display:flex; align-items:center; gap:var(--s-4); margin:0 0 var(--s-5);
+  font-family:var(--mono); font-size:var(--fs-2); font-weight:500; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--t-low);
+}
+.cs-sec__label::after{ content:""; flex:1; height:1px; background:var(--m-500); }
+.cs-sec__point{
+  margin:0 0 var(--s-6); max-width:28ch; text-wrap:balance;
+  font-family:var(--sans); font-weight:500; font-size:clamp(var(--fs-8),2.6vw,var(--fs-10));
+  line-height:1.15; letter-spacing:-.025em; color:var(--t-hi);
+}
+/* the old section claim, kept, now the first line of the argument rather than a second headline */
+.cs-layout .cs-sec__lede{
+  margin:0 0 clamp(var(--s-8),3.4vw,var(--s-10)); padding:0; border:0; max-width:52ch;
+  font-size:var(--fs-6); font-weight:400; line-height:1.5; letter-spacing:-.01em; color:var(--t-mid);
+}
+
+/* a numbered part inside a section, used for the decisions */
+.cs-sub{
+  margin-top:clamp(var(--s-10),4vw,var(--s-13)); padding-top:clamp(var(--s-8),3vw,var(--s-10));
+  border-top:1px solid var(--m-500);
+}
+.cs-sub__n{
+  display:block; margin:0 0 var(--s-3); font-family:var(--mono); font-size:var(--fs-1);
+  font-weight:500; letter-spacing:.14em; color:var(--t-low);
+}
+.cs-sub__title{
+  margin:0 0 var(--s-4); max-width:30ch; text-wrap:balance;
+  font-size:clamp(var(--fs-7),2vw,var(--fs-8)); line-height:1.2; letter-spacing:-.02em;
+}
+.cs-sub .cs-sec__lede{ margin-bottom:clamp(var(--s-7),3vw,var(--s-9)); }
+.cs-unit h4, .cs-side__text h4{ margin:0 0 var(--s-3); font-size:var(--fs-6); letter-spacing:-.015em; }
+.cs-side__text h4{ margin-bottom:var(--s-4); }
+.cs-layout .cs-sec > ul:not([class]), .cs-layout .cs-sec > ol:not([class]),
+.cs-layout .cs-sub > ul:not([class]), .cs-layout .cs-sub > ol:not([class]){
+  margin:0 0 clamp(var(--s-8),3.4vw,var(--s-10)); padding-left:var(--s-6); max-width:62ch;
+  color:var(--t-mid); display:flex; flex-direction:column; gap:var(--s-3);
+}
+
+/* the overview: the old six-line summary, cut to three, with its hairlines */
+.cs-overview{ list-style:none; margin:0 0 var(--s-8); padding:0; max-width:62ch; }
+.cs-overview li{ padding:var(--s-4) 0; border-top:1px solid var(--m-500); }
+.cs-overview li:last-child{ border-bottom:1px solid var(--m-500); }
+.cs-overview p{ margin:0; font-size:var(--fs-5); line-height:1.55; color:var(--t-mid); }
+.cs-overview b{ color:var(--t-hi); font-weight:500; }
+
+/* Side-by-side blocks stack in the reading column: the words, then the picture
+   that proves them. A tall panel keeps to a height you can take in at once. */
+.cs-layout .cs-side{ grid-template-columns:minmax(0,1fr); }
+.cs-layout .cs-side__text{ order:0; }
+.cs-layout .cs-side__text > p{ max-width:60ch; }
+.cs-layout .cs-side img{ max-height:min(72vh, 640px); }
+.cs-layout .cs-pair{ grid-template-columns:minmax(0,1fr); }
+
+/* ---- placeholders: copy still to be written. Deliberately loud. ---- */
+.tbd{
+  font-family:var(--mono); font-size:.9em; font-weight:500; letter-spacing:.02em; color:var(--t-hi);
+  background:var(--paper); outline:1px dashed var(--t-low); outline-offset:1px;
+  border-radius:var(--r-xs); padding:0 .35em;
+}
+p.tbd{ display:block; padding:var(--s-2) var(--s-3); }
+.chip.tbd{ font-size:var(--fs-1); border-color:var(--t-low); border-style:dashed; outline:0; }
+
+/* ---- click to zoom: a screenshot shrunk well below its own size opens full size ----
+   motion.js wraps such an image in a button; the dialog is native, so Esc and focus work. */
+.cs-zoom{
+  position:relative; display:block; width:fit-content; max-width:100%; margin:0 auto;
+  padding:0; border:0; background:none; color:inherit; font:inherit; cursor:zoom-in;
+  border-radius:10px;
+}
+.cs-zoom picture{ display:block; }
+.cs-side .cs-zoom{ margin-inline:0; }
+.cs-pair .cs-zoom, .cs-shot .cs-zoom{ width:100%; }
+.cs-zoom::after{
+  content:"Enlarge"; position:absolute; top:var(--s-3); right:var(--s-3);
+  padding:6px 9px; border-radius:var(--r-full);
+  font:500 var(--fs-1)/1 var(--mono); letter-spacing:.1em; text-transform:uppercase;
+  color:#F7F7F6; background:rgba(26,26,29,.86);
+  opacity:0; transition:opacity .2s var(--ease);
+}
+.cs-zoom:hover::after, .cs-zoom:focus-visible::after{ opacity:1; }
+/* no hover on a touch screen: a small expand mark stays on instead of the word */
+@media (hover:none){
+  .cs-zoom::after{
+    content:""; opacity:1; width:28px; height:28px; padding:0;
+    background:rgba(26,26,29,.78) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23F7F7F6' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M9.5 2.5h4v4M13.5 2.5 9 7M6.5 13.5h-4v-4M2.5 13.5 7 9'/></svg>") center / 14px no-repeat;
+  }
+}
+.cs-lightbox{
+  position:fixed; inset:0; width:100vw; height:100vh; height:100dvh; max-width:none; max-height:none;
+  margin:0; padding:var(--s-13) var(--s-6) var(--s-6); border:0;
+  background:var(--m-800); color:var(--t-hi);
+  overflow:auto; overscroll-behavior:contain;
+}
+.cs-lightbox[open]{ display:grid; }
+.cs-lightbox::backdrop{ background:rgba(26,26,29,.35); }
+.cs-lightbox img{ display:block; margin:auto; max-width:none; height:auto; cursor:zoom-out; }
+.cs-lightbox__close{ position:fixed; top:var(--s-4); right:var(--s-4); z-index:1; }
+html:has(.cs-lightbox[open]){ overflow:hidden; }
+@media (prefers-reduced-motion:reduce){ .cs-zoom::after{ transition:none; } }
+
+/* The music switch took the room the menu button had on a phone, pushing it off the
+   right edge. As on the home page, LinkedIn moves into the menu below 560px, on every
+   page whose menu carries it. */
+@media (max-width:560px){
+  .nav:has(.nav__sheet-narrow) .nav__links > .btn{ display:none; }
+}
+
+/* Every image in the reading column holds its box before it loads, so a jump from the
+   index lands where it should rather than being pushed down by pictures arriving above it.
+   --w is the file's own width and --ar its ratio, both written on the img. */
+.cs-layout img[style*="--w"]{ aspect-ratio:var(--ar); height:auto; }
+.cs-layout .cs-fig img[style*="--w"]{ width:min(100%, var(--w)); }
+.cs-layout .cs-side img[style*="--w"]{
+  width:min(100%, var(--w), calc(min(72vh, 640px) * var(--ar))); max-height:none;
+}

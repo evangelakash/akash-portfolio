@@ -172,8 +172,10 @@
     }
   }
 
-  /* ---- case study rail: scroll spy ---- */
-  var rail = document.querySelector('.cs-rail');
+  /* ---- case study index: scroll spy ----
+     The two-column pages carry .cs-index in their left column; a page still on the
+     old template carries .cs-rail. The same spy drives whichever one is there. */
+  var rail = document.querySelector('.cs-index') || document.querySelector('.cs-rail');
   if (rail && 'IntersectionObserver' in window) {
     var links = [].slice.call(rail.querySelectorAll('a'));
     var secs  = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
@@ -255,6 +257,72 @@
     }
   }
 
+
+  /* ---- click to zoom ----
+     In the reading column a wide screenshot can land at half its size or less, which
+     takes its interface text below reading size. Any such image becomes a button that
+     opens it at full size in a native modal dialog: Esc and the Close button shut it,
+     focus is held inside while it is open and goes back to the image afterwards.
+     Images that already show at (nearly) their own size are left alone. */
+  var zoomables = [].slice.call(document.querySelectorAll('.cs-main figure img')).filter(function(img){
+    return !img.closest('a, button');
+  });
+  if (zoomables.length && window.HTMLDialogElement) {
+    var box = document.createElement('dialog');
+    box.className = 'cs-lightbox';
+    box.innerHTML = '<button type="button" class="btn btn--sm cs-lightbox__close">Close</button><img alt="">';
+    document.body.appendChild(box);
+    var boxImg = box.querySelector('img');
+    var opener = null;
+    var close = function(){ if (box.open) box.close(); };
+    box.querySelector('.cs-lightbox__close').addEventListener('click', close);
+    boxImg.addEventListener('click', close);
+    box.addEventListener('click', function(e){ if (e.target === box) close(); });   // the empty ground around the image
+    box.addEventListener('close', function(){
+      boxImg.removeAttribute('src');
+      if (opener) opener.focus({ preventScroll: true });
+    });
+    /* the largest file on offer: the srcset's widest candidate, else the img's own src */
+    var largest = function(img){
+      var best = img.currentSrc || img.src, bestW = 0, pic = img.parentNode;
+      if (pic && pic.tagName === 'PICTURE') {
+        [].forEach.call(pic.querySelectorAll('source'), function(s){
+          (s.getAttribute('srcset') || '').split(',').forEach(function(c){
+            var p = c.trim().split(/\s+/), w = parseInt(p[1], 10) || 0;
+            if (p[0] && w >= bestW) { bestW = w; best = p[0]; }
+          });
+        });
+      }
+      return best;
+    };
+    /* A lazy image has no width until it arrives (the CSS sizes it from the file), so each
+       one is measured once it has loaded. Shown at 80% of its size or more, it is left alone. */
+    var consider = function(img){
+      var natural = +img.getAttribute('width') || img.naturalWidth;
+      if (!natural || !img.clientWidth || natural / img.clientWidth < 1.25) return;
+      var target = img.parentNode.tagName === 'PICTURE' ? img.parentNode : img;
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'cs-zoom';
+      btn.setAttribute('aria-label', 'Enlarge image' + (img.alt ? ': ' + img.alt : ''));
+      target.parentNode.insertBefore(btn, target);
+      btn.appendChild(target);
+      btn.addEventListener('click', function(){
+        opener = btn;
+        boxImg.src = largest(img);
+        boxImg.alt = img.alt;
+        boxImg.width = +img.getAttribute('width') || img.naturalWidth;
+        box.setAttribute('aria-label', img.alt || 'Enlarged image');
+        box.showModal();
+        box.scrollTop = 0; box.scrollLeft = 0;
+        box.querySelector('.cs-lightbox__close').focus();
+      });
+    };
+    zoomables.forEach(function(img){
+      if (img.complete && img.naturalWidth) consider(img);
+      else img.addEventListener('load', function(){ consider(img); }, { once: true });
+    });
+  }
 
   /* ---- cover videos ----
      A cover plays only while it is on screen (preload="none", so nothing downloads before that), pauses
