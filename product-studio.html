@@ -26,14 +26,14 @@
 <meta name="twitter:image" content="https://evangelakash.github.io/akash-portfolio/img/covers/product-studio-cover.jpg">
 <link rel="preload" href="fonts/Sora-300-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/Literata-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=65">
+<link rel="stylesheet" href="style.css?v=68">
 <script>document.documentElement.className+=" js";</script>
 <script>
 /* keeps the heavy files (the 3D house above all) on disk between visits; this host expires them in ten minutes */
 if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 </script>
 </head>
-<body id="top">
+<body id="top" class="cs-page">
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
@@ -64,127 +64,112 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
           <a href="index.html#about">About</a>
           <a href="index.html#contact">Contact</a>
           <a href="#top">Top of case study</a>
+          <a class="nav__sheet-narrow" href="https://www.linkedin.com/in/evangelakash" target="_blank" rel="noopener">LinkedIn &#8599;</a>
         </div>
       </details>
   </div>
 </header>
-<nav class="cs-rail" aria-label="Sections">
-  <ol>
-      <li class="cs-rail__grp" aria-hidden="true"><span class="cs-rail__label">The product</span></li>
-      <li><a href="#s01" class="is-here"><span class="cs-rail__label">What the studio is for</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s02"><span class="cs-rail__label">What the audit found</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li class="cs-rail__grp" aria-hidden="true"><span class="cs-rail__label">The research</span></li>
-      <li><a href="#s03"><span class="cs-rail__label">How we found out</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s04"><span class="cs-rail__label">Who had to agree</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li class="cs-rail__grp" aria-hidden="true"><span class="cs-rail__label">Three decisions</span></li>
-      <li><a href="#s05"><span class="cs-rail__label">Decision: one route, prompt to summary</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s06"><span class="cs-rail__label">Decision: the AI drafts, the team edits</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s07"><span class="cs-rail__label">Decision: a studio that looks like one product</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li class="cs-rail__grp" aria-hidden="true"><span class="cs-rail__label">Where it stands</span></li>
-      <li><a href="#s08"><span class="cs-rail__label">What leaves the studio</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s09"><span class="cs-rail__label">What happened</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-  </ol>
-</nav>
 <main id="main" tabindex="-1">
 
-<section class="cs-hero">
-  <div class="container">
-    <h1 class="cs-hero__title reveal" style="--d:80ms">Product Studio</h1>
-    <p class="cs-hero__dek reveal" style="--d:160ms">Product Studio is a separate application, opened from Console&rsquo;s Studios menu, that takes a raw product idea to a roadmap. The redesign kept the AI doing the drafting and handed the team the pen: every card it writes can be edited, or regenerated on its own, without starting over.</p>
+<div class="container cs-layout">
 
-    <dl class="cs-meta reveal" style="--d:240ms">
-      <div><dt>Project</dt><dd>Product Studio &middot; Feb 2025 &ndash; present</dd></div>
-      <div><dt>My role</dt><dd>UX designer &middot; research, flows, interface, the studio&rsquo;s visual language</dd></div>
-      <div><dt>Team</dt><dd>Two designers, with product and engineering</dd></div>
-      <div><dt>Deliverables</dt><dd>User flows, wireframes, hi-fi prototype, visual design</dd></div>
-      <div><dt>Status</dt><dd>Version 2 done &middot; version 3 in dev testing</dd></div>
-    </dl>
+<div class="cs-aside">
+  <header class="cs-info">
+    <p class="cs-info__type reveal">Product design</p>
+    <h1 class="cs-info__title reveal" style="--d:80ms">Product Studio</h1>
+    <p class="cs-info__dek reveal" style="--d:160ms">Product Studio is a separate application, opened from Console&rsquo;s Studios menu, that takes a raw product idea to a roadmap.</p>
+  </header>
+  <nav class="cs-index reveal" style="--d:240ms" aria-label="On this page">
+    <ol>
+      <li><a href="#overview" class="is-here" aria-current="true">Overview</a></li>
+      <li><a href="#problem">Problem</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#decisions">Decisions</a></li>
+      <li><a href="#final-design">Final design</a></li>
+      <li><a href="#impact">Impact</a></li>
+    </ol>
+  </nav>
+</div>
 
-    <figure class="cs-shot cs-shot--hero cs-shot--photo reveal" style="--d:320ms">
-  <picture><source type="image/webp" srcset="img/covers/product-studio-hero-700.webp 700w, img/covers/product-studio-hero-1100.webp 1100w, img/covers/product-studio-hero-1600.webp 1600w" sizes="(min-width:1360px) 1000px, 92vw"><img width="1600" height="1002" style="--ar:1600/1002" src="img/covers/product-studio-hero.jpg" alt="Product Studio&rsquo;s redesigned dashboard on a laptop, on a wooden table." loading="lazy" decoding="async"></picture>
+<div class="cs-main">
+
+<figure class="cs-shot cs-shot--hero cs-shot--photo reveal" style="--d:120ms">
+  <picture><source type="image/webp" srcset="img/covers/product-studio-hero-700.webp 700w, img/covers/product-studio-hero-1100.webp 1100w, img/covers/product-studio-hero-1600.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="1002" style="--w:1600px;--ar:1600/1002" src="img/covers/product-studio-hero.jpg" alt="Product Studio&rsquo;s redesigned dashboard on a laptop, on a wooden table." decoding="async"></picture>
 </figure>
 
-    <section class="cs-tldr reveal" style="--d:400ms" aria-label="Summary">
-      <h2>The whole thing, in six lines</h2>
-      <ol>
-        <li><p>Product Studio walks a product team from a raw idea to a plan: <b>understanding, personas, SWOT, features, roadmap</b>, then a summary to export.</p></li>
-        <li><p>An audit against our internal framework scored the old studio <b>49.9 out of 100</b>, against a benchmark of 80.</p></li>
-        <li><p>Research named four problems: <b>inconsistent UI, hard navigation, flat visualisation and accessibility gaps</b>.</p></li>
-        <li><p>The journey map gave each one a sentence: &ldquo;I&rsquo;m not sure where to begin.&rdquo; &ldquo;<b>I couldn&rsquo;t add additional points.</b>&rdquo;</p></li>
-        <li><p>The redesign is <b>one route from a single prompt to a summary</b>, and every card the AI writes can be <b>edited, or regenerated on its own</b>.</p></li>
-        <li><p>Version 3 is in dev testing. <b>There is no adoption figure yet</b>, and this page does not invent one.</p></li>
-      </ol>
-    </section>
+<dl class="cs-details reveal" style="--d:200ms">
+  <div><dt>Role</dt><dd>UX designer for research, flows, interface and the studio&rsquo;s visual language</dd></div>
+  <div><dt>Team</dt><dd>Two designers, with product and engineering</dd></div>
+  <div><dt>Timeline</dt><dd>Feb 2025 &ndash; present</dd></div>
+  <div><dt>Deliverables</dt><dd>User flows, wireframes, hi-fi prototype, visual design</dd></div>
+  <div><dt>Status</dt><dd>Version 2 done. Version 3 in dev testing.</dd></div>
+</dl>
 
-    <nav class="cs-map reveal" style="--d:480ms" aria-label="What the rest of this page covers">
-      <p class="cs-map__lead">That is the whole project. The rest is how each part was decided, and what it cost.</p>
-      <ol>
-        <li><a href="#s01"><b>The product</b><span>What the studio is for, and what an audit of the old one found</span><i>2 sections</i></a></li>
-        <li><a href="#s03"><b>The research</b><span>How the problems were found, and who had to agree on the order</span><i>2 sections</i></a></li>
-        <li><a href="#s05"><b>Three decisions</b><span>One route, editable output, and a look of its own</span><i>3 sections</i></a></li>
-        <li><a href="#s08"><b>Where it stands</b><span>What leaves the studio, and what I can and cannot claim yet</span><i>2 sections</i></a></li>
-      </ol>
-    </nav>
-  </div>
-</section>
+<section class="cs-sec" id="overview">
+<h2 class="cs-sec__label reveal">Overview</h2>
+<p class="cs-sec__point reveal">The redesign kept the AI doing the drafting and handed the team the pen.</p>
+<ol class="cs-overview reveal">
+  <li><p>Product Studio walks a product team from a raw idea to a plan: <b>understanding, personas, SWOT, features, roadmap</b>, then a summary to export.</p></li>
+  <li><p>An audit against our internal framework scored the old studio <b>49.9 out of 100</b>, against a benchmark of 80.</p></li>
+  <li><p>The redesign is <b>one route from a single prompt to a summary</b>, and every card the AI writes can be <b>edited, or regenerated on its own</b>.</p></li>
+</ol>
 
-<section class="cs-sec" id="s01">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">What the studio is for</h2>
-    <p class="cs-sec__lede reveal">Console is where agents get built. Product Studio is where a product team thinks.</p>
+<div class="cs-sub" id="s01">
+<h3 class="cs-sub__title reveal">What the studio is for</h3>
+<p class="cs-sec__lede reveal">Console is where agents get built. Product Studio is where a product team thinks.</p>
 <div class="cs-unit reveal">
   <p>Enterprise Console is where our agents are built and governed, and its Studios menu links out to separate applications. Product Studio is one of them: its own tab, its own access, no Console needed.</p>
   <p>Its job is the part of product work that happens before anything is built: a product manager arrives with an idea and needs to leave with something a team can act on, who it is for, which features matter first, and when they ship.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/ps/ps-old-screens-700.webp 700w, img/ps/ps-old-screens-1100.webp 1100w, img/ps/ps-old-screens-1600.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="863" style="--ar:1600/863" src="img/ps/ps-old-screens.jpg" alt="The old Product Studio home: a dark purple side bar, two start tiles, and recent creations shown as AI-generated thumbnails." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/ps/ps-old-screens-700.webp 700w, img/ps/ps-old-screens-1100.webp 1100w, img/ps/ps-old-screens-1600.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="863" style="--w:1600px;--ar:1600/863" src="img/ps/ps-old-screens.jpg" alt="The old Product Studio home: a dark purple side bar, two start tiles, and recent creations shown as AI-generated thumbnails." loading="lazy" decoding="async"></picture>
   <figcaption>The studio before the redesign.</figcaption>
 </figure>
 </div>
+</div>
 
-
-  </div>
 </section>
-<section class="cs-sec cs-sec--band" id="s02">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">What the audit found</h2>
-    <p class="cs-sec__lede reveal">The studio worked. An audit scored it 49.9 out of 100.</p>
+
+<section class="cs-sec" id="problem">
+<h2 class="cs-sec__label reveal">Problem</h2>
+<p class="cs-sec__point reveal">What the audit found</p>
+<p class="cs-sec__lede reveal">The studio worked. An audit scored it 49.9 out of 100.</p>
 <div class="cs-unit reveal">
   <p>We assessed the existing studio with an internal framework that scores an application on five parameters, usability, accessibility, aesthetics, content and performance, each against industry benchmarks. It scored <strong>49.9 out of 100</strong>. The benchmark is 80.</p>
   <p>A heuristic evaluation marked the problems on the screens themselves: a project name that could not be edited once created, elements that looked interactive and did nothing, a light mode switch that did not switch back, a dark theme without the contrast to read.</p>
   <p>Grouped, they came to four: <strong>inconsistent UI, hard navigation, flat visualisation, accessibility gaps</strong>.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/ps/ps-heuristic-700.webp 700w, img/ps/ps-heuristic-1100.webp 1100w, img/ps/ps-heuristic-1600.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="750" style="--ar:1600/750" src="img/ps/ps-heuristic.jpg" alt="The heuristic evaluation drawn over the old studio: red violation notes and green recommendation notes pointing at parts of the screen." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/ps/ps-heuristic-700.webp 700w, img/ps/ps-heuristic-1100.webp 1100w, img/ps/ps-heuristic-1600.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="750" style="--w:1600px;--ar:1600/750" src="img/ps/ps-heuristic.jpg" alt="The heuristic evaluation drawn over the old studio: red violation notes and green recommendation notes pointing at parts of the screen." loading="lazy" decoding="async"></picture>
   <figcaption>The heuristic evaluation, drawn on the interface: violations in red, recommendations in green.</figcaption>
 </figure>
 </div>
 
-
-  </div>
 </section>
-<section class="cs-sec" id="s03">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">How we found out</h2>
-    <p class="cs-sec__lede reveal">Three sources, scored the same way, so the findings could be ranked instead of argued.</p>
+
+<section class="cs-sec" id="research">
+<h2 class="cs-sec__label reveal">Research</h2>
+<p class="cs-sec__point reveal">How the problems were found, and who had to agree on the order.</p>
+
+<div class="cs-sub" id="s03">
+<h3 class="cs-sub__title reveal">How we found out</h3>
+<p class="cs-sec__lede reveal">Three sources, scored the same way, so the findings could be ranked instead of argued.</p>
 <div class="cs-unit reveal">
   <p>Three interviews with internal users and a survey, a screen-by-screen analysis against a UI framework, and two competitors: ProductPlan and Aha!</p>
   <p>The competitors split neatly: ProductPlan is quick to learn and does little beyond roadmaps, Aha! covers strategy through to execution and takes real time to learn.</p>
   <p>The most useful column was the last one, <em>how each of them beats us</em>.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/ps/ps-competitors-700.webp 700w, img/ps/ps-competitors-1100.webp 1100w, img/ps/ps-competitors-1600.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="387" style="--ar:1600/387" src="img/ps/ps-competitors.jpg" alt="Competitor assessment of ProductPlan and Aha!: overview, key features, USP, weakness, ease of use, how we are better, and how the competitor is better." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/ps/ps-competitors-700.webp 700w, img/ps/ps-competitors-1100.webp 1100w, img/ps/ps-competitors-1600.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="387" style="--w:1600px;--ar:1600/387" src="img/ps/ps-competitors.jpg" alt="Competitor assessment of ProductPlan and Aha!: overview, key features, USP, weakness, ease of use, how we are better, and how the competitor is better." loading="lazy" decoding="async"></picture>
   <figcaption>The competitor assessment, with a column for how each one beats us.</figcaption>
 </figure>
 </div>
 <div class="cs-unit reveal">
   <p>What users valued was just as clear: the studio fitted the way product management already worked. <strong>The strengths were in what it did. The problems were in how it felt to do it.</strong></p>
 </div>
+</div>
 
 
-  </div>
-</section>
-<section class="cs-sec cs-sec--band" id="s04">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Who had to agree</h2>
-    <p class="cs-sec__lede reveal">Three groups, and two of them rated the problem P0.</p>
+<div class="cs-sub" id="s04">
+<h3 class="cs-sub__title reveal">Who had to agree</h3>
+<p class="cs-sec__lede reveal">Three groups, and two of them rated the problem P0.</p>
 <div class="cs-unit reveal">
   <p>The product director had the most riding on it, high interest and high influence, and named a slow-feeling workflow and an inconsistent interface.</p>
   <p>Developers named a confusing flow and an unintuitive interface. Both came out P0. Product owners, medium on both counts, wanted interactivity and personalisation: P1.</p>
@@ -193,9 +178,9 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 <table class="cs-table"><caption class="vh">Stakeholder interest, influence, concerns and priority</caption>
   <thead><tr><th scope="col">Group</th><th scope="col">Interest</th><th scope="col">Influence</th><th scope="col">Key concerns</th><th scope="col">Priority</th></tr></thead>
   <tbody>
-    <tr><td>Product director</td><td>High</td><td>High</td><td>Perceived slow workflow &middot; UI inconsistency</td><td class="p0">P0</td></tr>
-    <tr><td>Developers</td><td>High</td><td>Medium</td><td>Confusing user flow &middot; unintuitive UI &middot; inconsistent experience</td><td class="p0">P0</td></tr>
-    <tr><td>Product owners</td><td>Medium</td><td>Medium</td><td>Limited interactivity &middot; no personalisation</td><td class="p1">P1</td></tr>
+    <tr><td>Product director</td><td>High</td><td>High</td><td>Perceived slow workflow, UI inconsistency</td><td class="p0">P0</td></tr>
+    <tr><td>Developers</td><td>High</td><td>Medium</td><td>Confusing user flow, unintuitive UI, inconsistent experience</td><td class="p0">P0</td></tr>
+    <tr><td>Product owners</td><td>Medium</td><td>Medium</td><td>Limited interactivity, no personalisation</td><td class="p1">P1</td></tr>
   </tbody>
 </table>
 </div>
@@ -213,21 +198,24 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 <div class="cs-unit reveal">
   <p>Ranked this way, the fixes everything else depended on came first. <strong>Personalisation, the one thing product owners asked for by name, came last.</strong></p>
 </div>
+</div>
 
-
-  </div>
 </section>
-<section class="cs-sec" id="s05">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Decision: one route, prompt to summary</h2>
-    <p class="cs-sec__lede reveal">The old studio was a set of tools. The new one is a route.</p>
+
+<section class="cs-sec" id="decisions">
+<h2 class="cs-sec__label reveal">Decisions</h2>
+<p class="cs-sec__point reveal">Three decisions: one route, editable output, and a look of its own.</p>
+
+<div class="cs-sub" id="s05">
+<h3 class="cs-sub__title reveal">One route, prompt to summary</h3>
+<p class="cs-sec__lede reveal">The old studio was a set of tools. The new one is a route.</p>
 <div class="cs-unit reveal">
   <p>Mapped out, the old flow branched in ways that left people unsure where they were: several ways in, branches that doubled back, no marker for how far a project had got.</p>
   <p>The journey map had it in a user's words: <em>&ldquo;I'm not sure where to begin.&rdquo;</em></p>
   <p><strong>The redesigned flow is a line with one loop in it.</strong></p>
   <p>A project starts from a single prompt; the studio drafts the understanding, then personas, SWOT, features and the roadmap, one step at a time, and at every step asks whether this needs changes. If it does, you change it there.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/ps/ps-journey-700.webp 700w, img/ps/ps-journey-1100.webp 1100w, img/ps/ps-journey-1600.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="496" style="--ar:1600/496" src="img/ps/ps-journey.jpg" alt="The user journey map: stages from launching the studio to the help bot, with user needs, actions, devices, emotions, pain points and possible solutions for each." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/ps/ps-journey-700.webp 700w, img/ps/ps-journey-1100.webp 1100w, img/ps/ps-journey-1600.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="496" style="--w:1600px;--ar:1600/496" src="img/ps/ps-journey.jpg" alt="The user journey map: stages from launching the studio to the help bot, with user needs, actions, devices, emotions, pain points and possible solutions for each." loading="lazy" decoding="async"></picture>
   <figcaption>The journey map: what people needed, did and felt at each stage, and where it hurt.</figcaption>
 </figure>
 </div>
@@ -236,27 +224,26 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 </div>
 
 <div class="cs-duo reveal">
-  <figure><picture><source type="image/webp" srcset="img/ps/ps-flow-current-700.webp 700w, img/ps/ps-flow-current-1100.webp 1100w, img/ps/ps-flow-current-1600.webp 1600w" sizes="(min-width:900px) 544px, 92vw"><img width="1600" height="876" style="--ar:1600/876" src="img/ps/ps-flow-current.jpg" alt="The old user flow as a flowchart, branching several ways from the dashboard, with sticky notes marking problems." loading="lazy" decoding="async"></picture><figcaption>Before: the flow as it was mapped, with the problems pinned to it.</figcaption></figure>
-  <figure><picture><source type="image/webp" srcset="img/ps/ps-flow-expected-700.webp 700w, img/ps/ps-flow-expected-1100.webp 1100w" sizes="(min-width:900px) 544px, 92vw"><img width="1584" height="1508" style="--ar:1584/1508" src="img/ps/ps-flow-expected.jpg" alt="The redesigned user flow: one path from launch to a completed brainstorm, with a loop back for changes at every step." loading="lazy" decoding="async"></picture><figcaption>After: one path, with a loop back for changes at every step.</figcaption></figure>
+  <figure><picture><source type="image/webp" srcset="img/ps/ps-flow-current-700.webp 700w, img/ps/ps-flow-current-1100.webp 1100w, img/ps/ps-flow-current-1600.webp 1600w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1600" height="876" style="--w:1600px;--ar:1600/876" src="img/ps/ps-flow-current.jpg" alt="The old user flow as a flowchart, branching several ways from the dashboard, with sticky notes marking problems." loading="lazy" decoding="async"></picture><figcaption>Before: the flow as it was mapped, with the problems pinned to it.</figcaption></figure>
+  <figure><picture><source type="image/webp" srcset="img/ps/ps-flow-expected-700.webp 700w, img/ps/ps-flow-expected-1100.webp 1100w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1584" height="1508" style="--w:1584px;--ar:1584/1508" src="img/ps/ps-flow-expected.jpg" alt="The redesigned user flow: one path from launch to a completed brainstorm, with a loop back for changes at every step." loading="lazy" decoding="async"></picture><figcaption>After: one path, with a loop back for changes at every step.</figcaption></figure>
 </div>
 <div class="cs-duo reveal">
-  <figure><picture><source type="image/webp" srcset="img/ps/ps-dashboard-700.webp 700w, img/ps/ps-dashboard-1100.webp 1100w, img/ps/ps-dashboard-1600.webp 1600w" sizes="(min-width:900px) 544px, 92vw"><img width="1600" height="1109" style="--ar:1600/1109" src="img/ps/ps-dashboard.jpg" alt="The redesigned dashboard: Ideas to Action, three studios to start, and recent projects below." loading="lazy" decoding="async"></picture><figcaption>The dashboard opens on what you came to do: a studio to start, or a recent project to pick up.</figcaption></figure>
-  <figure><picture><source type="image/webp" srcset="img/ps/ps-prompt-700.webp 700w, img/ps/ps-prompt-1100.webp 1100w, img/ps/ps-prompt-1600.webp 1600w" sizes="(min-width:900px) 544px, 92vw"><img width="1600" height="1094" style="--ar:1600/1094" src="img/ps/ps-prompt.jpg" alt="The prompt screen: a greeting, one question, a prompt bar with workspace selection and attachments, and three suggestions." loading="lazy" decoding="async"></picture><figcaption>One prompt starts a project, with room for a workspace, attachments and a starting suggestion.</figcaption></figure>
+  <figure><picture><source type="image/webp" srcset="img/ps/ps-dashboard-700.webp 700w, img/ps/ps-dashboard-1100.webp 1100w, img/ps/ps-dashboard-1600.webp 1600w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1600" height="1109" style="--w:1600px;--ar:1600/1109" src="img/ps/ps-dashboard.jpg" alt="The redesigned dashboard: Ideas to Action, three studios to start, and recent projects below." loading="lazy" decoding="async"></picture><figcaption>The dashboard opens on what you came to do: a studio to start, or a recent project to pick up.</figcaption></figure>
+  <figure><picture><source type="image/webp" srcset="img/ps/ps-prompt-700.webp 700w, img/ps/ps-prompt-1100.webp 1100w, img/ps/ps-prompt-1600.webp 1600w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1600" height="1094" style="--w:1600px;--ar:1600/1094" src="img/ps/ps-prompt.jpg" alt="The prompt screen: a greeting, one question, a prompt bar with workspace selection and attachments, and three suggestions." loading="lazy" decoding="async"></picture><figcaption>One prompt starts a project, with room for a workspace, attachments and a starting suggestion.</figcaption></figure>
+</div>
 </div>
 
-  </div>
-</section>
-<section class="cs-sec cs-sec--band" id="s06">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Decision: the AI drafts, the team edits</h2>
-    <p class="cs-sec__lede reveal">An answer you can only accept or regenerate from scratch is not a draft. It is a verdict.</p>
+
+<div class="cs-sub" id="s06">
+<h3 class="cs-sub__title reveal">The AI drafts, the team edits</h3>
+<p class="cs-sec__lede reveal">An answer you can only accept or regenerate from scratch is not a draft. It is a verdict.</p>
 <div class="cs-unit reveal">
   <p>The pain points were mostly one complaint in different places: a product name that could not be edited, nowhere to add a persona, no way to add a point the SWOT missed.</p>
   <p><strong>The output arrived finished, and the only way to change it was to ask for all of it again.</strong></p>
   <p>So every step is made of cards, and every card belongs to the team.</p>
   <p>Understanding, personas, SWOT points, features and roadmap items are all cards, and any card can be edited in place, deleted, or regenerated on its own with a note on what to change.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/ps/ps-components-700.webp 700w, img/ps/ps-components-1100.webp 1100w, img/ps/ps-components-1600.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="817" style="--ar:1600/817" src="img/ps/ps-components.jpg" alt="Product Studio components: the Ask me chat, an edit and delete menu, impact and priority sliders, a date range picker, a regenerate prompt, and roadmap cards." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/ps/ps-components-700.webp 700w, img/ps/ps-components-1100.webp 1100w, img/ps/ps-components-1600.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="817" style="--w:1600px;--ar:1600/817" src="img/ps/ps-components.jpg" alt="Product Studio components: the Ask me chat, an edit and delete menu, impact and priority sliders, a date range picker, a regenerate prompt, and roadmap cards." loading="lazy" decoding="async"></picture>
   <figcaption>The pieces every step is built from: the Ask me panel, an edit menu, impact and priority, a regenerate prompt.</figcaption>
 </figure>
 </div>
@@ -268,45 +255,44 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <p>A plan the team has rewritten is no longer the AI's recommendation, which is the point, but it means the studio can never say the roadmap is what the model suggested. The summary has to say who wrote what.</p>
 </div>
 
-
 <ol class="cs-seq reveal" aria-label="The five steps of a project, in order">
-  <li><figure><picture><source type="image/webp" srcset="img/ps/ps-understanding-700.webp 700w, img/ps/ps-understanding-1100.webp 1100w, img/ps/ps-understanding-1600.webp 1600w" sizes="(min-width:900px) 544px, 92vw"><img width="1600" height="960" style="--ar:1600/960" src="img/ps/ps-understanding.jpg" alt="The understanding step: separate cards for problem, solution, value proposition, key metrics, alternatives, solution tenets, customer segments and key partners." loading="lazy" decoding="async"></picture><figcaption>Understanding: the problem broken into cards, each one editable on its own.</figcaption></figure></li>
-  <li><figure><picture><source type="image/webp" srcset="img/ps/ps-persona-700.webp 700w, img/ps/ps-persona-1100.webp 1100w, img/ps/ps-persona-1600.webp 1600w" sizes="(min-width:900px) 544px, 92vw"><img width="1600" height="960" style="--ar:1600/960" src="img/ps/ps-persona.jpg" alt="The user persona step: four persona cards with a quote, personality tags and fields for pain points, motivations, goals and expectations." loading="lazy" decoding="async"></picture><figcaption>Personas, each an editable card, with room to add the one the AI missed.</figcaption></figure></li>
-  <li><figure><picture><source type="image/webp" srcset="img/ps/ps-swot-700.webp 700w, img/ps/ps-swot-1100.webp 1100w, img/ps/ps-swot-1600.webp 1600w" sizes="(min-width:900px) 544px, 92vw"><img width="1600" height="960" style="--ar:1600/960" src="img/ps/ps-swot.jpg" alt="The SWOT step: strengths, weaknesses, opportunities and threats, each quadrant with an add button, and items carrying impact and priority." loading="lazy" decoding="async"></picture><figcaption>SWOT: every quadrant takes new points, and items carry an impact and a priority.</figcaption></figure></li>
-  <li><figure><picture><source type="image/webp" srcset="img/ps/ps-features-700.webp 700w, img/ps/ps-features-1100.webp 1100w, img/ps/ps-features-1600.webp 1600w" sizes="(min-width:900px) 544px, 92vw"><img width="1600" height="960" style="--ar:1600/960" src="img/ps/ps-features.jpg" alt="The feature list step: features sorted into Must have, Should have and Could have columns, each a card with tags." loading="lazy" decoding="async"></picture><figcaption>Features, already sorted into must, should and could have.</figcaption></figure></li>
-  <li><figure><picture><source type="image/webp" srcset="img/ps/ps-roadmap-700.webp 700w, img/ps/ps-roadmap-1100.webp 1100w, img/ps/ps-roadmap-1600.webp 1600w" sizes="(min-width:900px) 544px, 92vw"><img width="1600" height="960" style="--ar:1600/960" src="img/ps/ps-roadmap.jpg" alt="The product roadmap step: features laid out across four quarters as bars on a timeline." loading="lazy" decoding="async"></picture><figcaption>The roadmap, by quarter, rearranged by hand.</figcaption></figure></li>
+  <li><figure><picture><source type="image/webp" srcset="img/ps/ps-understanding-700.webp 700w, img/ps/ps-understanding-1100.webp 1100w, img/ps/ps-understanding-1600.webp 1600w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1600" height="960" style="--w:1600px;--ar:1600/960" src="img/ps/ps-understanding.jpg" alt="The understanding step: separate cards for problem, solution, value proposition, key metrics, alternatives, solution tenets, customer segments and key partners." loading="lazy" decoding="async"></picture><figcaption>Understanding: the problem broken into cards, each one editable on its own.</figcaption></figure></li>
+  <li><figure><picture><source type="image/webp" srcset="img/ps/ps-persona-700.webp 700w, img/ps/ps-persona-1100.webp 1100w, img/ps/ps-persona-1600.webp 1600w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1600" height="960" style="--w:1600px;--ar:1600/960" src="img/ps/ps-persona.jpg" alt="The user persona step: four persona cards with a quote, personality tags and fields for pain points, motivations, goals and expectations." loading="lazy" decoding="async"></picture><figcaption>Personas, each an editable card, with room to add the one the AI missed.</figcaption></figure></li>
+  <li><figure><picture><source type="image/webp" srcset="img/ps/ps-swot-700.webp 700w, img/ps/ps-swot-1100.webp 1100w, img/ps/ps-swot-1600.webp 1600w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1600" height="960" style="--w:1600px;--ar:1600/960" src="img/ps/ps-swot.jpg" alt="The SWOT step: strengths, weaknesses, opportunities and threats, each quadrant with an add button, and items carrying impact and priority." loading="lazy" decoding="async"></picture><figcaption>SWOT: every quadrant takes new points, and items carry an impact and a priority.</figcaption></figure></li>
+  <li><figure><picture><source type="image/webp" srcset="img/ps/ps-features-700.webp 700w, img/ps/ps-features-1100.webp 1100w, img/ps/ps-features-1600.webp 1600w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1600" height="960" style="--w:1600px;--ar:1600/960" src="img/ps/ps-features.jpg" alt="The feature list step: features sorted into Must have, Should have and Could have columns, each a card with tags." loading="lazy" decoding="async"></picture><figcaption>Features, already sorted into must, should and could have.</figcaption></figure></li>
+  <li><figure><picture><source type="image/webp" srcset="img/ps/ps-roadmap-700.webp 700w, img/ps/ps-roadmap-1100.webp 1100w, img/ps/ps-roadmap-1600.webp 1600w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1600" height="960" style="--w:1600px;--ar:1600/960" src="img/ps/ps-roadmap.jpg" alt="The product roadmap step: features laid out across four quarters as bars on a timeline." loading="lazy" decoding="async"></picture><figcaption>The roadmap, by quarter, rearranged by hand.</figcaption></figure></li>
 </ol>
-  </div>
-</section>
-<section class="cs-sec" id="s07">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Decision: a studio that looks like one product</h2>
-    <p class="cs-sec__lede reveal">Inconsistency was first on the list, and the cheapest problem to leave unsolved.</p>
+</div>
+
+
+<div class="cs-sub" id="s07">
+<h3 class="cs-sub__title reveal">A studio that looks like one product</h3>
+<p class="cs-sec__lede reveal">Inconsistency was first on the list, and the cheapest problem to leave unsolved.</p>
 <div class="cs-unit reveal">
   <p><strong>The first goal I set was a visual language specific to the studio</strong>: one set of components, one type scale, one colour, used the same way on every screen.</p>
   <p>The old studio had drifted screen by screen; the new one is assembled from a component board.</p>
   <p>The colour is the violet the <a href="design-system.html">Play+ design system</a> assigns to Product Studio, so the studio is recognisably itself while sharing its buttons, fields and cards with Console and the other studios.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/ps/ps-glimpse-700.webp 700w, img/ps/ps-glimpse-1100.webp 1100w, img/ps/ps-glimpse-1600.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="816" style="--ar:1600/816" src="img/ps/ps-glimpse.jpg" alt="A collage of redesigned Product Studio screens: dashboard, prompt, summary, personas, understanding, feature list and SWOT." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/ps/ps-glimpse-700.webp 700w, img/ps/ps-glimpse-1100.webp 1100w, img/ps/ps-glimpse-1600.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="816" style="--w:1600px;--ar:1600/816" src="img/ps/ps-glimpse.jpg" alt="A collage of redesigned Product Studio screens: dashboard, prompt, summary, personas, understanding, feature list and SWOT." loading="lazy" decoding="async"></picture>
   <figcaption>The redesigned studio, one visual language across every screen.</figcaption>
 </figure>
 </div>
 <div class="cs-unit reveal">
   <p>Several heuristic findings were fixed once, in the components, rather than screen by screen: tags got room between them, every step shows where you are in the sequence, and cards that looked editable now are.</p>
 </div>
+</div>
 
-
-  </div>
 </section>
-<section class="cs-sec cs-sec--band" id="s08">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">What leaves the studio</h2>
-    <p class="cs-sec__lede reveal">The flow ends in a summary, because people asked for one.</p>
+
+<section class="cs-sec" id="final-design">
+<h2 class="cs-sec__label reveal">Final design</h2>
+<p class="cs-sec__point reveal">What leaves the studio</p>
+<p class="cs-sec__lede reveal">The flow ends in a summary, because people asked for one.</p>
 <div class="cs-unit reveal">
   <p><em>&ldquo;I would prefer to get a summary instead of revisiting every step&rdquo;</em> was on the journey map beside the roadmap stage.</p>
   <p>The summary screen is the answer: understanding, personas, features and roadmap on one page, with exports to Jira, CSV or a zip file.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/ps/ps-summary-700.webp 700w, img/ps/ps-summary-1100.webp 1100w, img/ps/ps-summary-1600.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="960" style="--ar:1600/960" src="img/ps/ps-summary.jpg" alt="The summary screen: a progress ring, a line splitting the work between the AI and the user, export buttons, and panels for understanding, personas, feature list and roadmap." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/ps/ps-summary-700.webp 700w, img/ps/ps-summary-1100.webp 1100w, img/ps/ps-summary-1600.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="960" style="--w:1600px;--ar:1600/960" src="img/ps/ps-summary.jpg" alt="The summary screen: a progress ring, a line splitting the work between the AI and the user, export buttons, and panels for understanding, personas, feature list and roadmap." loading="lazy" decoding="async"></picture>
   <figcaption>The summary: the whole brainstorm on one page, the AI&rsquo;s share and the team&rsquo;s, and the exports.</figcaption>
 </figure>
 </div>
@@ -314,21 +300,21 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <p>It also says who did the work. The session summary gives the AI its share of the result and the team theirs, which is the honest version of what the studio does.</p>
 </div>
 
-
-  </div>
 </section>
-<section class="cs-sec" id="s09">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">What happened</h2>
-    <p class="cs-sec__lede reveal">Version 3 is in dev testing. I have no adoption figure to give you.</p>
+
+<section class="cs-sec" id="impact">
+<h2 class="cs-sec__label reveal">Impact</h2>
+<p class="cs-sec__point reveal">Version 3 is in dev testing. I have no adoption figure to give you.</p>
 <div class="cs-unit reveal">
   <p>Version 2 is done and version 3 is in dev testing. It has not been in front of the product teams it was designed for, so there is no before-and-after figure, and I would rather say that than estimate one.</p>
   <p>Two measures will say whether it worked. <strong>How often a card is edited against how often it is regenerated</strong>, which shows whether people trust a draft enough to fix it rather than reroll it. And how many projects reach the summary.</p>
 </div>
 
-
-  </div>
 </section>
+
+</div>
+</div>
+
 <section class="cs-next reveal" aria-label="Next case study">
   <div class="container">
     <a href="design-system.html">
@@ -362,12 +348,12 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 <footer class="footer">
   <div class="container footer__inner">
     <span>&copy; 2026 Akash Raj</span>
-    <span>Designed by me &middot; built with AI</span>
+    <span>Designed by me, built with AI</span>
     <a href="#top">Back to top &uarr;</a>
   </div>
 </footer>
 
-<script src="motion.js?v=30"></script>
+<script src="motion.js?v=32"></script>
 <script type="module" src="sound.js?v=3"></script>
 </body>
 </html>

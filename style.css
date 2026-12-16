@@ -2056,3 +2056,55 @@ html:has(.cs-lightbox[open]){ overflow:hidden; }
 .cs-page .cs-zoom::after,
 .cs-page .sketch::after{ font-family:var(--sans); letter-spacing:.06em; }
 .cs-page .footer{ font-family:var(--sans); font-size:var(--fs-3); }
+
+/* The blocks the other three case studies bring into the reading column follow
+   the same type: Sora for captions, figures and table heads. Token names stay in
+   the code face, because they are code. */
+.cs-page .cs-duo figcaption,
+.cs-page .cs-seq figcaption,
+.cs-page .cs-shot figcaption,
+.cs-page .csw figcaption,
+.cs-page .pd figcaption,
+.cs-page .ds-demo figcaption{ font-family:var(--sans); letter-spacing:0; }
+.cs-page .cs-stats span,
+.cs-page .cs-table .p0, .cs-page .cs-table .p1, .cs-page .cs-table .p2,
+.cs-page .cs-rank li::before,
+.cs-page .cs-rank > li > b,
+.cs-page .ds-bars li, .cs-page .ds-radii li, .cs-page .ds-mini, .cs-page .ds-type dd,
+.cs-page .ds-demo__read{ font-family:var(--sans); }
+.cs-page .cs-table th,
+.cs-page .cs-end__l,
+.cs-page .ds-seg legend,
+.cs-page .ds-mini thead th{ font-family:var(--sans); font-size:var(--fs-2); letter-spacing:.06em; }
+.cs-page .ds-spec code, .cs-page .ds-demo__read code{ font-family:var(--mono); }
+.cs-page .pd text{ font-family:var(--sans); }
+.cs-page .pd .t-lab{ letter-spacing:.06em; }
+
+/* Play+ token cards: inside a decision the card headings are h4 */
+.ds-spec__card h4{
+  margin:0 0 var(--s-4); font-family:var(--sans); font-size:var(--fs-2); font-weight:500;
+  letter-spacing:.06em; text-transform:uppercase; color:var(--t-low);
+}
+.ds-spec__card * + h4{ margin-top:var(--s-7); }
+/* Three cards side by side squeezed the spacing bars below their own values in the
+   reading column. Two across instead: spacing beside radius and elevation, then type
+   and layout under both, each half of that card in its own column. */
+@media (min-width:641px){
+  .cs-layout .ds-spec{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .cs-layout .ds-spec__card:last-child{
+    grid-column:1 / -1; display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-template-rows:auto auto; grid-auto-flow:column; column-gap:var(--s-8);
+  }
+  .cs-layout .ds-spec__card:last-child * + h4{ margin-top:0; }
+  /* the five radius samples size to their names, so radius-pill stays on one line */
+  .cs-layout .ds-radii{ grid-template-columns:repeat(5,auto); justify-content:space-between; }
+  .cs-layout .ds-radii code{ white-space:nowrap; }
+}
+
+/* Four figures in the reading column: two by two, not three and a stray */
+.cs-layout .cs-stats{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+/* On a phone the longest spacing bar pushed its card past the gutter: the bars give way instead */
+@media (max-width:640px){
+  .cs-layout .ds-spec{ grid-template-columns:minmax(0,1fr); }
+  .cs-layout .ds-bars li{ grid-template-columns:5.6em minmax(0,1fr) 2em; }
+}

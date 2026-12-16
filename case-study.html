@@ -26,14 +26,14 @@
 <meta name="twitter:image" content="https://evangelakash.github.io/akash-portfolio/og-cover.png">
 <link rel="preload" href="fonts/Sora-300-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/Literata-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=65">
+<link rel="stylesheet" href="style.css?v=68">
 <script>document.documentElement.className+=" js";</script>
 <script>
 /* keeps the heavy files (the 3D house above all) on disk between visits; this host expires them in ten minutes */
 if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 </script>
 </head>
-<body id="top">
+<body id="top" class="cs-page">
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
@@ -64,92 +64,69 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
           <a href="index.html#about">About</a>
           <a href="index.html#contact">Contact</a>
           <a href="#top">Top of case study</a>
+          <a class="nav__sheet-narrow" href="https://www.linkedin.com/in/evangelakash" target="_blank" rel="noopener">LinkedIn &#8599;</a>
         </div>
       </details>
   </div>
 </header>
 
-<nav class="cs-rail" aria-label="Sections">
-  <ol>
-      <li class="cs-rail__grp" aria-hidden="true"><span class="cs-rail__label">The problem</span></li>
-      <li><a href="#s01" class="is-here"><span class="cs-rail__label">The situation</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s03"><span class="cs-rail__label">What was actually broken</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li class="cs-rail__grp" aria-hidden="true"><span class="cs-rail__label">The bet</span></li>
-      <li><a href="#s05"><span class="cs-rail__label">Day zero, and buy-in</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li class="cs-rail__grp" aria-hidden="true"><span class="cs-rail__label">Four decisions</span></li>
-      <li><a href="#s07"><span class="cs-rail__label">Decision: killing the stepper</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s08"><span class="cs-rail__label">Decision: one playground</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s09"><span class="cs-rail__label">Decision: the canvas gets the room</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s10"><span class="cs-rail__label">The structure: grouped by verb</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li class="cs-rail__grp" aria-hidden="true"><span class="cs-rail__label">What happened</span></li>
-      <li><a href="#s12"><span class="cs-rail__label">What happened</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s13"><span class="cs-rail__label">What didn't work, and V2</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li class="cs-rail__grp" aria-hidden="true"><span class="cs-rail__label">What&rsquo;s next</span></li>
-      <li><a href="#s15"><span class="cs-rail__label">What I'd do differently</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-  </ol>
-</nav>
-
 <main id="main" tabindex="-1">
 
-<section class="cs-hero">
-  <div class="container">
-    <h1 class="cs-hero__title cs-hero__title--sub reveal" style="--d:80ms">Console</h1>
-    <p class="cs-hero__sub reveal" style="--d:120ms">Redesigning an enterprise platform for building and governing AI agents</p>
-    <p class="cs-hero__dek reveal" style="--d:160ms">The agent-building tools split into two camps: powerful but developer-only, or easy but unfit for enterprise. None of them had governance. Console had to be all three at once.</p>
+<div class="container cs-layout">
 
-    <dl class="cs-meta reveal" style="--d:240ms">
-      <div><dt>Project</dt><dd>Enterprise Console &middot; Mar 2025 &ndash; present</dd></div>
-      <div><dt>My role</dt><dd>Information architecture, playground &amp; output model</dd></div>
-      <div><dt>Team</dt><dd>Four designers, director reviewing</dd></div>
-      <div><dt>Outcome</dt><dd>Adoption +50%, 1,000+ users at one client</dd></div>
-      <div><dt>Status</dt><dd>Shipped &middot; V2 done &middot; ongoing</dd></div>
-    </dl>
+<div class="cs-aside">
+  <header class="cs-info">
+    <p class="cs-info__type reveal">Product design</p>
+    <h1 class="cs-info__title reveal" style="--d:80ms">Console</h1>
+    <p class="cs-info__dek reveal" style="--d:160ms">Redesigning an enterprise platform for building and governing AI agents</p>
+  </header>
+  <nav class="cs-index reveal" style="--d:240ms" aria-label="On this page">
+    <ol>
+      <li><a href="#overview" class="is-here" aria-current="true">Overview</a></li>
+      <li><a href="#problem">Problem</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#decisions">Decisions</a></li>
+      <li><a href="#final-design">Final design</a></li>
+      <li><a href="#impact">Impact</a></li>
+      <li><a href="#whats-next">What&rsquo;s next</a></li>
+    </ol>
+  </nav>
+</div>
 
-    <figure class="cs-shot cs-shot--hero cs-shot--bare reveal" style="--d:320ms">
-  <picture><source type="image/webp" srcset="img/console-macbook-700.webp 700w, img/console-macbook-1100.webp 1100w, img/console-macbook.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="957" style="--ar:1600/957" src="img/console-macbook.png" alt="Enterprise Console after the redesign." loading="lazy" decoding="async" srcset="img/console-macbook-700.png 700w, img/console-macbook-1100.png 1100w, img/console-macbook.png 1600w" sizes="(min-width:1360px) 1112px, 92vw"></picture>
+<div class="cs-main">
+
+<figure class="cs-shot cs-shot--hero cs-shot--bare reveal" style="--d:120ms">
+  <picture><source type="image/webp" srcset="img/console-macbook-700.webp 700w, img/console-macbook-1100.webp 1100w, img/console-macbook.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="957" style="--w:1600px;--ar:1600/957" src="img/console-macbook.png" alt="Enterprise Console after the redesign." decoding="async" srcset="img/console-macbook-700.png 700w, img/console-macbook-1100.png 1100w, img/console-macbook.png 1600w" sizes="(min-width:1100px) 790px, 92vw"></picture>
 </figure>
 
-    <section class="cs-tldr reveal" style="--d:400ms" aria-label="Summary">
-      <h2>The whole thing, in six lines</h2>
-      <ol>
-        <li><p>We had shipped an agentic platform and <b>almost nobody was using it.</b> The rebuild was funded to fix that.</p></li>
-        <li><p>The audit named four problems. <b>Two of them were the same problem</b>, one task split across two tabs.</p></li>
-        <li><p>Every competitor was either powerful but developer-only, or easy but unfit for enterprise. <b>None had governance.</b></p></li>
-        <li><p>So Console took two bets that pull against each other: <b>freedom to build from nothing, and a gate on reuse.</b></p></li>
-        <li><p>Thirteen flat navigation items became <b>five intentions</b>, grouped by verb, a structure that scales.</p></li>
-        <li><p>Adoption rose <b>roughly 50%</b> over the previous version. Agent output quality is still the weak point.</p></li>
-      </ol>
-    </section>
+<dl class="cs-details reveal" style="--d:200ms">
+  <div><dt>Role</dt><dd>Information architecture, playground &amp; output model</dd></div>
+  <div><dt>Team</dt><dd>Four designers, director reviewing</dd></div>
+  <div><dt>Timeline</dt><dd>Mar 2025 &ndash; present</dd></div>
+  <div><dt>Outcome</dt><dd>Adoption +50%, 1,000+ users at one client</dd></div>
+  <div><dt>Status</dt><dd>Shipped, V2 done, ongoing</dd></div>
+</dl>
 
-    <div class="cs-outcome reveal" style="--d:440ms">
-      <div><b>~50%</b><span>adoption increase over the year after launch</span></div>
-      <div><b>1,000+</b><span>users at the client I worked closest to</span></div>
-      <div><b>13 &rarr; 5</b><span>navigation items collapsed into intentions</span></div>
-      <div><b>6</b><span>object types under one Build surface</span></div>
-    </div>
-
-    <nav class="cs-map reveal" style="--d:480ms" aria-label="What the rest of this page covers">
-      <p class="cs-map__lead">That is the whole project. The rest is how each part was decided, and what it cost.</p>
-      <ol>
-        <li><a href="#s01"><b>The problem</b><span>Who uses Console, what the audit found, and what I didn&rsquo;t know going in</span><i>2 sections</i></a></li>
-        <li><a href="#s05"><b>The bet</b><span>Day zero and governance, and the stakeholders I had to win first</span><i>1 section</i></a></li>
-        <li><a href="#s07"><b>Four decisions</b><span>The stepper, the playground, the canvas, and the structure</span><i>4 sections</i></a></li>
-        <li><a href="#s12"><b>What happened</b><span>The outcome, where the number comes from, and the part that fell short</span><i>2 sections</i></a></li>
-        <li><a href="#s15"><b>What&rsquo;s next</b><span>What I&rsquo;d do differently</span><i>1 section</i></a></li>
-      </ol>
-    </nav>
-  </div>
+<section class="cs-sec" id="overview">
+<h2 class="cs-sec__label reveal">Overview</h2>
+<p class="cs-sec__point reveal">The agent-building tools split into two camps: powerful but developer-only, or easy but unfit for enterprise.</p>
+<p class="cs-sec__lede reveal">None of them had governance. Console had to be all three at once.</p>
+<ol class="cs-overview reveal">
+  <li><p>We had shipped an agentic platform and <b>almost nobody was using it.</b> The rebuild was funded to fix that.</p></li>
+  <li><p>Thirteen flat navigation items became <b>five intentions</b>, grouped by verb, a structure that scales.</p></li>
+  <li><p>Adoption rose <b>roughly 50%</b> over the previous version. Agent output quality is still the weak point.</p></li>
+</ol>
 </section>
 
-<section class="cs-sec" id="s01">
-  <div class="container">
-<p class="cs-sec__lede reveal">We had already built an agentic platform. Almost nobody was using it.</p>
+<section class="cs-sec" id="problem">
+<h2 class="cs-sec__label reveal">Problem</h2>
+<p class="cs-sec__point reveal">We had already built an agentic platform. Almost nobody was using it.</p>
 <div class="cs-unit reveal">
   <p>Version one let enterprise teams create agents and chain them into workflows. It shipped and stalled, for two reasons at once: the technology wasn't producing good enough output, and the interface didn't let people build what they came to build.</p>
   <p>That mattered commercially. We sold clients a platform for building agents against their own processes, and a product with weak adoption can't be sold that way.</p>
   <p>The rebuild was funded on two fronts: strengthen the technology, redesign the experience. <strong>Design owned half of a commercial bet.</strong></p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/console-old-screen-700.webp 700w, img/console-old-screen-1100.webp 1100w, img/console-old-screen.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="858" style="--ar:1600/858" src="img/console-old-screen.png" alt="Old Console, before the redesign." loading="lazy" decoding="async" srcset="img/console-old-screen-700.png 700w, img/console-old-screen-1100.png 1100w, img/console-old-screen.png 1600w" sizes="(min-width:1360px) 1112px, 92vw"></picture>
+  <picture><source type="image/webp" srcset="img/console-old-screen-700.webp 700w, img/console-old-screen-1100.webp 1100w, img/console-old-screen.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="858" style="--w:1600px;--ar:1600/858" src="img/console-old-screen.png" alt="Old Console, before the redesign." loading="lazy" decoding="async" srcset="img/console-old-screen-700.png 700w, img/console-old-screen-1100.png 1100w, img/console-old-screen.png 1600w" sizes="(min-width:1100px) 790px, 92vw"></picture>
   <figcaption>The product before the rebuild.</figcaption>
 </figure>
 </div>
@@ -159,20 +136,19 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <p><strong>The full SDLC is too large to be one pipeline</strong>, so developers chain small agents instead, each passing to the next.</p>
   <p>That set the unit of the product: what a user builds isn't <em>a workflow</em>, it's <em>an agent that composes with other agents</em>.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/console-homepage-700.webp 700w, img/console-homepage-1100.webp 1100w, img/console-homepage.webp 1532w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1532" height="1090" style="--ar:1532/1090" src="img/console-homepage.png" alt="MySpace, the landing surface every role shares." loading="lazy" decoding="async" srcset="img/console-homepage-700.png 700w, img/console-homepage-1100.png 1100w, img/console-homepage.png 1532w" sizes="(min-width:1360px) 1112px, 92vw"></picture>
+  <picture><source type="image/webp" srcset="img/console-homepage-700.webp 700w, img/console-homepage-1100.webp 1100w, img/console-homepage.webp 1532w" sizes="(min-width:1100px) 790px, 92vw"><img width="1532" height="1090" style="--w:1532px;--ar:1532/1090" src="img/console-homepage.png" alt="MySpace, the landing surface every role shares." loading="lazy" decoding="async" srcset="img/console-homepage-700.png 700w, img/console-homepage-1100.png 1100w, img/console-homepage.png 1532w" sizes="(min-width:1100px) 790px, 92vw"></picture>
   <figcaption>MySpace, where all five roles land.</figcaption>
 </figure>
 </div>
-</div>
-</section>
-<section class="cs-sec cs-sec--band" id="s03">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">What was actually broken</h2>
-    <p class="cs-sec__lede reveal">The audit named four problems. Two of them were the same problem.</p>
+
+
+<div class="cs-sub" id="s03">
+<h3 class="cs-sub__title reveal">What was actually broken</h3>
+<p class="cs-sec__lede reveal">The audit named four problems. Two of them were the same problem.</p>
 <div class="cs-unit reveal">
   <p>Old Console put thirteen items in one flat side panel: Prompts, Models, Collections, Tools, Agents, Workflows, Guardrails, Analytics, Security, Plugins, Settings, Playground, ChatBot Config.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/console-heuristic-700.webp 700w, img/console-heuristic-1100.webp 1100w, img/console-heuristic.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="930" style="--ar:1600/930" src="img/console-heuristic.png" alt="The heuristic evaluation: violations and recommendations marked directly on the screen." loading="lazy" decoding="async" srcset="img/console-heuristic-700.png 700w, img/console-heuristic-1100.png 1100w, img/console-heuristic.png 1600w" sizes="(min-width:1360px) 1112px, 92vw"></picture>
+  <picture><source type="image/webp" srcset="img/console-heuristic-700.webp 700w, img/console-heuristic-1100.webp 1100w, img/console-heuristic.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="930" style="--w:1600px;--ar:1600/930" src="img/console-heuristic.png" alt="The heuristic evaluation: violations and recommendations marked directly on the screen." loading="lazy" decoding="async" srcset="img/console-heuristic-700.png 700w, img/console-heuristic-1100.png 1100w, img/console-heuristic.png 1600w" sizes="(min-width:1100px) 790px, 92vw"></picture>
   <figcaption>The audit, marked up on the interface itself: violations in orange, recommendations in green.</figcaption>
 </figure>
 </div>
@@ -189,8 +165,8 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
     <g class="fade">
       <rect class="box" x="24" y="46" width="230" height="120" rx="8"/>
       <rect class="box" x="386" y="46" width="230" height="120" rx="8"/>
-      <text class="t-lab" x="24" y="34">Tab 1 · Guardrails</text>
-      <text class="t-lab" x="386" y="34">Tab 2 · Agent</text>
+      <text class="t-lab" x="24" y="34">Tab 1: Guardrails</text>
+      <text class="t-lab" x="386" y="34">Tab 2: Agent</text>
       <text class="t-hi" x="46" y="94">Create the rule</text>
       <text x="46" y="116">name, type,</text>
       <text x="46" y="132">logic, threshold</text>
@@ -208,16 +184,17 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <figcaption>The clearest single instance of the fracture: one conceptual job, make a rule and apply the rule, split across two tabs, with nothing connecting them.</figcaption>
 </figure>
 </div>
+</div>
 
-  </div>
 </section>
-<section class="cs-sec" id="s05">
-  <div class="container">
-<p class="cs-sec__lede reveal">Two camps, one tradeoff, and governance missing from all of it.</p>
+
+<section class="cs-sec" id="research">
+<h2 class="cs-sec__label reveal">Research</h2>
+<p class="cs-sec__point reveal">Two camps, one tradeoff, and governance missing from all of it.</p>
 <div class="cs-unit reveal">
   <p>We assessed CrewAI, Metaflow, Flowise, Dify and LangGraph, with the two columns most competitive audits skip: <em>how we're better</em> and <em>how they're better</em>.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/console-competitors-700.webp 700w, img/console-competitors-1100.webp 1100w, img/console-competitors.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="650" style="--ar:1600/650" src="img/console-competitors.png" alt="Competitor assessment across overview, USP, weakness, ease of use, and how each beats us." loading="lazy" decoding="async" srcset="img/console-competitors-700.png 700w, img/console-competitors-1100.png 1100w, img/console-competitors.png 1600w" sizes="(min-width:1360px) 1112px, 92vw"></picture>
+  <picture><source type="image/webp" srcset="img/console-competitors-700.webp 700w, img/console-competitors-1100.webp 1100w, img/console-competitors.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="650" style="--w:1600px;--ar:1600/650" src="img/console-competitors.png" alt="Competitor assessment across overview, USP, weakness, ease of use, and how each beats us." loading="lazy" decoding="async" srcset="img/console-competitors-700.png 700w, img/console-competitors-1100.png 1100w, img/console-competitors.png 1600w" sizes="(min-width:1100px) 790px, 92vw"></picture>
   <figcaption>The competitive assessment, including a column for how each competitor beats us.</figcaption>
 </figure>
 </div>
@@ -246,9 +223,9 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 <table class="cs-table"><caption class="vh">Stakeholder interest, influence, concerns and priority</caption>
   <thead><tr><th scope="col">Group</th><th scope="col">Interest</th><th scope="col">Influence</th><th scope="col">Key concerns</th><th scope="col">Priority</th></tr></thead>
   <tbody>
-    <tr><td>Business decision makers</td><td>High</td><td>High</td><td>Perceived slow workflow · UI inconsistency</td><td class="p0">P0</td></tr>
-    <tr><td>Managers</td><td>Medium</td><td>Medium</td><td>Limited interactivity · usability</td><td class="p1">P1</td></tr>
-    <tr class="row-key"><td>Engineers <em>(the actual users)</em></td><td>Medium</td><td>Low</td><td>Confusing flow · unintuitive UI · inconsistent experience</td><td class="p2">P2</td></tr>
+    <tr><td>Business decision makers</td><td>High</td><td>High</td><td>Perceived slow workflow, UI inconsistency</td><td class="p0">P0</td></tr>
+    <tr><td>Managers</td><td>Medium</td><td>Medium</td><td>Limited interactivity, usability</td><td class="p1">P1</td></tr>
+    <tr class="row-key"><td>Engineers <em>(the actual users)</em></td><td>Medium</td><td>Low</td><td>Confusing flow, unintuitive UI, inconsistent experience</td><td class="p2">P2</td></tr>
   </tbody>
 </table>
 </div>
@@ -291,22 +268,26 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <figcaption>The two camps, and the corner neither of them reached.</figcaption>
 </figure>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/console-stakeholder-map-700.webp 700w, img/console-stakeholder-map-1100.webp 1100w, img/console-stakeholder-map.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="578" style="--ar:1600/578" src="img/console-stakeholder-map.png" alt="Stakeholder heat map across involvement, issues, motivations and expected changes." loading="lazy" decoding="async" srcset="img/console-stakeholder-map-700.png 700w, img/console-stakeholder-map-1100.png 1100w, img/console-stakeholder-map.png 1600w" sizes="(min-width:1360px) 1112px, 92vw"></picture>
+  <picture><source type="image/webp" srcset="img/console-stakeholder-map-700.webp 700w, img/console-stakeholder-map-1100.webp 1100w, img/console-stakeholder-map.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="578" style="--w:1600px;--ar:1600/578" src="img/console-stakeholder-map.png" alt="Stakeholder heat map across involvement, issues, motivations and expected changes." loading="lazy" decoding="async" srcset="img/console-stakeholder-map-700.png 700w, img/console-stakeholder-map-1100.png 1100w, img/console-stakeholder-map.png 1600w" sizes="(min-width:1100px) 790px, 92vw"></picture>
   <figcaption>The stakeholder heat map: interest, influence and what each group actually cared about.</figcaption>
 </figure>
 </div>
-</div>
+
 </section>
-<section class="cs-sec cs-sec--band" id="s07">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Decision: killing the stepper</h2>
-    <p class="cs-sec__lede reveal">Agent creation used to be a five-step wizard. It is now one page.</p>
+
+<section class="cs-sec" id="decisions">
+<h2 class="cs-sec__label reveal">Decisions</h2>
+<p class="cs-sec__point reveal">Three decisions: the stepper, the playground and the canvas.</p>
+
+<div class="cs-sub" id="s07">
+<h3 class="cs-sub__title reveal">Killing the stepper</h3>
+<p class="cs-sec__lede reveal">Agent creation used to be a five-step wizard. It is now one page.</p>
 <div class="cs-unit reveal">
   <p>The old flow ran <strong>General Info → Prompt → Model → ICL → Guardrails</strong>, one screen at a time, the conventional answer to a complex configuration task.</p>
   <p>The audit found the opposite: five gated steps meant a long time per agent, and no way to see the whole shape of what you were configuring.</p>
   <p>They also made <strong>an experience hostile to non-technical users</strong>, the exact audience Console was sold to reach.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/console-agent-creation-700.webp 700w, img/console-agent-creation-1100.webp 1100w, img/console-agent-creation.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="1089" style="--ar:1600/1089" src="img/console-agent-creation.png" alt="Agent creation on one page: agent details, behaviour and model configuration side by side." loading="lazy" decoding="async" srcset="img/console-agent-creation-700.png 700w, img/console-agent-creation-1100.png 1100w, img/console-agent-creation.png 1600w" sizes="(min-width:1360px) 1112px, 92vw"></picture>
+  <picture><source type="image/webp" srcset="img/console-agent-creation-700.webp 700w, img/console-agent-creation-1100.webp 1100w, img/console-agent-creation.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="1089" style="--w:1600px;--ar:1600/1089" src="img/console-agent-creation.png" alt="Agent creation on one page: agent details, behaviour and model configuration side by side." loading="lazy" decoding="async" srcset="img/console-agent-creation-700.png 700w, img/console-agent-creation-1100.png 1100w, img/console-agent-creation.png 1600w" sizes="(min-width:1100px) 790px, 92vw"></picture>
   <figcaption>Agent creation after the rebuild: everything the five wizard steps used to gate, on one page.</figcaption>
 </figure>
 </div>
@@ -317,7 +298,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <figure class="sketch">
   <svg viewBox="0 0 640 250" role="img" aria-label="A five-step wizard replaced by a single configuration page.">
     <g class="fade">
-      <text class="t-lab" x="20" y="24">Before · five gated steps</text>
+      <text class="t-lab" x="20" y="24">Before: five gated steps</text>
       <rect class="box--ghost" x="20" y="38" width="96" height="52" rx="7"/>
       <rect class="box--ghost" x="140" y="38" width="96" height="52" rx="7"/>
       <rect class="box--ghost" x="260" y="38" width="96" height="52" rx="7"/>
@@ -336,7 +317,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
     <path class="ink ink--key" style="--d:1000ms" d="M308 142 L316 130"/>
 
     <g class="fade" style="--d:1200ms">
-      <text class="t-lab" x="20" y="176">After · one page</text>
+      <text class="t-lab" x="20" y="176">After: one page</text>
       <rect class="box box--key" x="20" y="188" width="576" height="52" rx="8"/>
       <text class="t-hi" x="40" y="218">General</text>
       <text class="t-hi" x="150" y="218">Prompt</text>
@@ -348,14 +329,14 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <figcaption>Most case studies say "we considered a wizard." Console had one, and we removed it, trading a gentler arrival for a surface you can see whole.</figcaption>
 </figure>
 </div>
+</div>
 
-  </div>
-</section>
-<section class="cs-sec" id="s08">
-  <div class="container">
+
+<div class="cs-sub" id="s08">
+<h3 class="cs-sub__title reveal">One playground</h3>
 <p class="cs-sec__lede reveal">Every persona converges on text or code. So differentiate at the edge.</p>
 <div class="cs-unit reveal">
-  <h3>Three habitats, and no principle to collapse them</h3>
+  <h4>Three habitats, and no principle to collapse them</h4>
 </div>
 <ul>
 <li><strong>Developers</strong> live in VS Code, with resizable panes, several sections open at once, and a layout they arrange themselves</li>
@@ -395,19 +376,19 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
         <text class="t-lab fade" style="--d:700ms" x="330" y="128">must collapse into one</text>
         <g class="fade" style="--d:950ms">
           <rect class="box--ghost" x="232" y="134" width="176" height="22" rx="4"/>
-          <text class="t-key" x="246" y="149">one surface &#183; principle unknown</text>
+          <text class="t-key" x="246" y="149">one surface, principle unknown</text>
         </g>
       </svg>
       <figcaption>Three habits pulling in three directions. Building one interface for each was never viable, and the principle that collapsed them into one came later, not going in.</figcaption>
     </figure>
 </div>
 <div class="cs-unit reveal">
-  <h3>The decision</h3>
+  <h4>The decision</h4>
   <p>The obvious move, a tailored experience per role, multiplies surface area and fragments the product into five half-maintained things.</p>
   <p>The persona mapping surfaced one thing: <strong>every persona converges on the same two output types.</strong> Developers want code and links; PMs want text as a PDF, DOC or MD file.</p>
   <p>So differentiation belonged at the edge: one playground, one input model, output rendered as text, with export format the only thing that varies by role.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/console-components-700.webp 700w, img/console-components-1100.webp 1100w, img/console-components.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="811" style="--ar:1600/811" src="img/console-components.png" alt="Component library: tool metadata, LLM configuration, knowledge base, guardrails." loading="lazy" decoding="async" srcset="img/console-components-700.png 700w, img/console-components-1100.png 1100w, img/console-components.png 1600w" sizes="(min-width:1360px) 1112px, 92vw"></picture>
+  <picture><source type="image/webp" srcset="img/console-components-700.webp 700w, img/console-components-1100.webp 1100w, img/console-components.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="811" style="--w:1600px;--ar:1600/811" src="img/console-components.png" alt="Component library: tool metadata, LLM configuration, knowledge base, guardrails." loading="lazy" decoding="async" srcset="img/console-components-700.png 700w, img/console-components-1100.png 1100w, img/console-components.png 1600w" sizes="(min-width:1100px) 790px, 92vw"></picture>
   <figcaption>The components the playground is assembled from.</figcaption>
 </figure>
 </div>
@@ -415,9 +396,10 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 <p>Everything that made each persona distinct was given up: the resizable multi-pane environment for developers, the step-by-step scaffolding for PMs.</p>
 <p>It bought one coherent product a single team could maintain and every role could learn once. On a platform sold as a general capability, coherence was worth more than fit.</p></div>
 </div>
-</section>
-<section class="cs-sec cs-sec--band" id="s09">
-  <div class="container">
+
+
+<div class="cs-sub" id="s09">
+<h3 class="cs-sub__title reveal">The canvas gets the room</h3>
 <p class="cs-sec__lede reveal">Explicitness traded for calm.</p>
 <div class="cs-unit reveal">
   <p>The first pass came from another designer on the team, and it was boxy: every element fully enclosed in its own rectangle.</p>
@@ -469,16 +451,18 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
       <figcaption>Containers removed, padding cut back, and roughly two thirds of the screen handed to the canvas. The cost was explicitness; the gain was room to think.</figcaption>
     </figure>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/console-pipeline-700.webp 700w, img/console-pipeline-1100.webp 1100w, img/console-pipeline.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="1089" style="--ar:1600/1089" src="img/console-pipeline.png" alt="Pipeline creation: agent library on the left, canvas taking the rest." loading="lazy" decoding="async" srcset="img/console-pipeline-700.png 700w, img/console-pipeline-1100.png 1100w, img/console-pipeline.png 1600w" sizes="(min-width:1360px) 1112px, 92vw"></picture>
+  <picture><source type="image/webp" srcset="img/console-pipeline-700.webp 700w, img/console-pipeline-1100.webp 1100w, img/console-pipeline.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="1089" style="--w:1600px;--ar:1600/1089" src="img/console-pipeline.png" alt="Pipeline creation: agent library on the left, canvas taking the rest." loading="lazy" decoding="async" srcset="img/console-pipeline-700.png 700w, img/console-pipeline-1100.png 1100w, img/console-pipeline.png 1600w" sizes="(min-width:1100px) 790px, 92vw"></picture>
   <figcaption>The canvas, with the library collapsible beside it.</figcaption>
 </figure>
 </div>
 </div>
+
 </section>
-<section class="cs-sec" id="s10">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">The structure: grouped by verb</h2>
-    <p class="cs-sec__lede reveal">Thirteen peers became five intentions.</p>
+
+<section class="cs-sec" id="final-design">
+<h2 class="cs-sec__label reveal">Final design</h2>
+<p class="cs-sec__point reveal">The structure: grouped by verb</p>
+<p class="cs-sec__lede reveal">Thirteen peers became five intentions.</p>
 <ul>
 <li><strong>MySpace</strong>: where you land. Your own work.</li>
 <li><strong>Build</strong>: agents, pipelines, APB, knowledge bases, tools, guardrails</li>
@@ -507,7 +491,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <figure class="sketch">
   <svg viewBox="0 0 640 380" role="img" aria-label="Thirteen flat navigation items regrouped into five intentions.">
     <g class="fade">
-      <text class="t-note" x="20" y="24">Before · 13 object types, flat</text>
+      <text class="t-note" x="20" y="24">Before: 13 object types, flat</text>
     </g>
     <g class="fade" style="--d:200ms">
       <rect class="box--ghost" x="20" y="36" width="150" height="316" rx="8"/>
@@ -523,7 +507,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
     <path class="ink ink--key" style="--d:1200ms" d="M258 190 L 245 197"/>
 
     <g class="fade" style="--d:1400ms">
-      <text class="t-lab" x="284" y="24">After · 5 intentions</text>
+      <text class="t-lab" x="284" y="24">After: 5 intentions</text>
       <rect class="box" x="284" y="36" width="150" height="34" rx="7"/><text class="t-hi" x="300" y="58">MySpace</text>
       <rect class="box box--key" x="284" y="80" width="150" height="34" rx="7"/><text class="t-hi" x="300" y="102">Build</text>
       <rect class="box" x="284" y="212" width="150" height="34" rx="7"/><text class="t-hi" x="300" y="234">Discover</text>
@@ -582,7 +566,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 </figure>
 </div>
 
-  </div>
+  
 <figure class="sketch">
       <svg viewBox="0 0 640 150" role="img" aria-label="An agent owns its model setting and a pipeline inherits it. The reverse edge, a pipeline overriding an agent's model, does not exist.">
         <g class="fade">
@@ -609,11 +593,12 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
       </svg>
       <figcaption>Every tier owns its own properties and higher tiers inherit rather than override. That is what keeps a reusable part reusable.</figcaption>
     </figure>
+
 </section>
-<section class="cs-sec cs-sec--band" id="s12">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">What happened</h2>
-    <p class="cs-sec__lede reveal">Adoption rose roughly 50% over the previous version.</p>
+
+<section class="cs-sec" id="impact">
+<h2 class="cs-sec__label reveal">Impact</h2>
+<p class="cs-sec__point reveal">Adoption rose roughly 50% over the previous version.</p>
 <div class="cs-stats">
   <div><b>~50%</b><span>adoption increase<br>over the year after launch</span></div>
   <div><b>1,000+</b><span>users at the client<br>I worked closest to</span></div>
@@ -623,7 +608,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 <div class="cs-unit reveal">
   <p>Console is deployed across multiple enterprise clients. At the one I worked closest to it reached <strong>1,000+ users</strong>.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/console-impact-framework-700.webp 700w, img/console-impact-framework-1100.webp 1100w, img/console-impact-framework.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="488" style="--ar:1600/488" src="img/console-impact-framework.png" alt="Impact assessment framework scoring each recommendation." loading="lazy" decoding="async" srcset="img/console-impact-framework-700.png 700w, img/console-impact-framework-1100.png 1100w, img/console-impact-framework.png 1600w" sizes="(min-width:1360px) 1112px, 92vw"></picture>
+  <picture><source type="image/webp" srcset="img/console-impact-framework-700.webp 700w, img/console-impact-framework-1100.webp 1100w, img/console-impact-framework.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="488" style="--w:1600px;--ar:1600/488" src="img/console-impact-framework.png" alt="Impact assessment framework scoring each recommendation." loading="lazy" decoding="async" srcset="img/console-impact-framework-700.png 700w, img/console-impact-framework-1100.png 1100w, img/console-impact-framework.png 1600w" sizes="(min-width:1100px) 790px, 92vw"></picture>
   <figcaption>The impact assessment framework behind the prioritisation.</figcaption>
 </figure>
 </div>
@@ -638,12 +623,10 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 <li>Drag-and-drop composition from the library onto the canvas, <strong>what made building quick</strong></li>
 </ul>
 
-  </div>
-</section>
-<section class="cs-sec" id="s13">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">What didn't work</h2>
-    <p class="cs-sec__lede reveal">Agent output quality fell short, and part of that was a design problem.</p>
+
+<div class="cs-sub" id="s13">
+<h3 class="cs-sub__title reveal">What didn't work</h3>
+<p class="cs-sec__lede reveal">Agent output quality fell short, and part of that was a design problem.</p>
 <div class="cs-unit reveal">
   <p>Users had to supply far more context than expected before an agent returned anything usable. The root cause sat in the model layer, not the interface.</p>
 </div>
@@ -651,17 +634,17 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 <p>If users must supply more context to get good output, then <strong>the surface where they supply it is a design surface</strong>: context scaffolding, worked examples, inline guidance on what a given agent needs.</p>
   <p>Blaming the model alone would be accurate but incomplete.</p></div>
 <div class="cs-unit reveal">
-  <h3>The V2 answer: describe it instead of configuring it</h3>
+  <h4>The V2 answer: describe it instead of configuring it</h4>
   <p>Version two added natural-language creation across all six build types. Instead of filling a form, a user describes what they want and it gets built; the form stayed as the slower route.</p>
   <p>A form asks for values, not intent. <strong>A prompt gathers what someone is trying to achieve in their own words, which is exactly what the model was starving for.</strong></p>
   <p>The fix for a model problem turned out to be an interface.</p>
 </div>
 
-  </div>
+  
 <figure class="sketch">
       <svg viewBox="0 0 640 152" role="img" aria-label="Creating an agent took six form fields in version one. In version two the same goal is one sentence in a prompt box.">
         <g class="fade">
-          <text class="t-lab" x="24" y="16">V1 &#183; configuration form</text>
+          <text class="t-lab" x="24" y="16">V1: configuration form</text>
           <g class="box--ghost">
             <rect x="24" y="24" width="232" height="12" rx="2"/><rect x="24" y="42" width="232" height="12" rx="2"/>
             <rect x="24" y="60" width="232" height="12" rx="2"/><rect x="24" y="78" width="232" height="12" rx="2"/>
@@ -669,7 +652,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
           </g>
           <text x="24" y="144">6 fields, asked for values</text>
 
-          <text class="t-lab" x="384" y="16">V2 &#183; prompt</text>
+          <text class="t-lab" x="384" y="16">V2: prompt</text>
           <rect class="box--key" x="384" y="24" width="232" height="102" rx="6"/>
           <text class="t-hi" x="400" y="58">an agent that reviews pull</text>
           <text class="t-hi" x="400" y="74">requests and flags security</text>
@@ -682,12 +665,14 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
       </svg>
       <figcaption>A form collects values one field at a time. A prompt collects intent in a sentence, which is the thing the model was starving for.</figcaption>
     </figure>
+</div>
+
 </section>
 
-<section class="cs-sec cs-sec--band" id="s15">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">What I'd do differently</h2>
-    <p class="cs-sec__lede reveal">I'd make it as simple as ChatGPT.</p>
+<section class="cs-sec" id="whats-next">
+<h2 class="cs-sec__label reveal">What&rsquo;s next</h2>
+<p class="cs-sec__point reveal">What I'd do differently</p>
+<p class="cs-sec__lede reveal">I'd make it as simple as ChatGPT.</p>
 <div class="cs-unit reveal">
   <p>One prompt box. You describe what you want, any of the six build types, and it gets built, with the process assembling above the box as it happens rather than after a wait.</p>
   <figure class="pd" aria-label="A prompt box where someone types what they want. Three process steps assemble above it as the sentence is read, rather than appearing after a wait.">
@@ -737,8 +722,11 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <p>Building them has meant breaking our own rules, and fixing that is system-level work that hasn't happened yet.</p>
 </div>
 
-  </div>
 </section>
+
+</div>
+</div>
+
 <section class="cs-next reveal" aria-label="Next case study">
   <div class="container">
     <a href="apb.html">
@@ -773,12 +761,12 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 <footer class="footer">
   <div class="container footer__inner">
     <span>&copy; 2026 Akash Raj</span>
-    <span>Designed by me &middot; built with AI</span>
+    <span>Designed by me, built with AI</span>
     <a href="#top">Back to top &uarr;</a>
   </div>
 </footer>
 
-<script src="motion.js?v=30"></script>
+<script src="motion.js?v=32"></script>
 <script type="module" src="sound.js?v=3"></script>
 </body>
 </html>

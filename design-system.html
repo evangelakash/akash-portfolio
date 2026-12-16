@@ -26,14 +26,14 @@
 <meta name="twitter:image" content="https://evangelakash.github.io/akash-portfolio/img/covers/design-system-poster.jpg">
 <link rel="preload" href="fonts/Sora-300-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/Literata-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=65">
+<link rel="stylesheet" href="style.css?v=68">
 <script>document.documentElement.className+=" js";</script>
 <script>
 /* keeps the heavy files (the 3D house above all) on disk between visits; this host expires them in ten minutes */
 if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 </script>
 </head>
-<body id="top">
+<body id="top" class="cs-page">
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
@@ -64,89 +64,81 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
           <a href="index.html#about">About</a>
           <a href="index.html#contact">Contact</a>
           <a href="#top">Top of case study</a>
+          <a class="nav__sheet-narrow" href="https://www.linkedin.com/in/evangelakash" target="_blank" rel="noopener">LinkedIn &#8599;</a>
         </div>
       </details>
   </div>
 </header>
-<nav class="cs-rail" aria-label="Sections">
-  <ol>
-      <li class="cs-rail__grp" aria-hidden="true"><span class="cs-rail__label">The problem</span></li>
-      <li><a href="#s01" class="is-here"><span class="cs-rail__label">Why one system</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s02"><span class="cs-rail__label">A principle before a component</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li class="cs-rail__grp" aria-hidden="true"><span class="cs-rail__label">Four decisions</span></li>
-      <li><a href="#s03"><span class="cs-rail__label">Decision: roles, not colours</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s04"><span class="cs-rail__label">Decision: dark mode is a mapping</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s05"><span class="cs-rail__label">Decision: one button for every case</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s06"><span class="cs-rail__label">The foundations, as tokens</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li class="cs-rail__grp" aria-hidden="true"><span class="cs-rail__label">Keeping it one system</span></li>
-      <li><a href="#s07"><span class="cs-rail__label">Glass, with rules</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s08"><span class="cs-rail__label">The library</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s09"><span class="cs-rail__label">Governance</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-      <li><a href="#s10"><span class="cs-rail__label">Where it stands</span><i class="cs-rail__tick" aria-hidden="true"></i></a></li>
-  </ol>
-</nav>
 <main id="main" tabindex="-1">
 
-<section class="cs-hero">
-  <div class="container">
-    <h1 class="cs-hero__title reveal" style="--d:80ms">Play+ Design System</h1>
-    <p class="cs-hero__dek reveal" style="--d:160ms">Play+ is the design system under Enterprise Console, APB, Product Studio and the other AAVA studios: one component library that every product themes as its own, in light and dark, without a single product-specific variant.</p>
+<div class="container cs-layout">
 
-    <dl class="cs-meta reveal" style="--d:240ms">
-      <div><dt>Project</dt><dd>Play+ &middot; Jan 2025 &ndash; present</dd></div>
-      <div><dt>My role</dt><dd>Core team &middot; architecture, components and tokens, motion, documentation</dd></div>
-      <div><dt>Team</dt><dd>Core design team, with developers and product managers</dd></div>
-      <div><dt>Scope</dt><dd>12 brand palettes &middot; light and dark &middot; four to six products</dd></div>
-      <div><dt>Status</dt><dd>Version 2 developed &middot; in use across the studios</dd></div>
-    </dl>
+<div class="cs-aside">
+  <header class="cs-info">
+    <p class="cs-info__type reveal">Design system</p>
+    <h1 class="cs-info__title reveal" style="--d:80ms">Play+ Design System</h1>
+    <p class="cs-info__dek reveal" style="--d:160ms">One component library that every product themes as its own, in light and dark, without a single product-specific variant.</p>
+  </header>
+  <nav class="cs-index reveal" style="--d:240ms" aria-label="On this page">
+    <ol>
+      <li><a href="#overview" class="is-here" aria-current="true">Overview</a></li>
+      <li><a href="#problem">Problem</a></li>
+      <li><a href="#decisions">Decisions</a></li>
+      <li><a href="#final-design">Final design</a></li>
+      <li><a href="#impact">Impact</a></li>
+    </ol>
+  </nav>
+</div>
 
-    <figure class="cs-shot cs-shot--hero cs-shot--video reveal" style="--d:320ms">
+<div class="cs-main">
+
+<figure class="cs-shot cs-shot--hero cs-shot--video reveal" style="--d:120ms">
       <video class="cover-video" muted loop playsinline preload="none" data-autoplay poster="img/covers/design-system-poster-1600.webp" width="1920" height="1080" aria-label="Play+ components in motion: a liquid loader, a toggle, a stepper, a spinner, a glass surface, button tabs and a dropdown.">
         <source src="img/covers/design-system-1080.mp4" type='video/mp4; codecs="hvc1"'>
         <source src="img/covers/design-system-720.mp4" type="video/mp4">
       </video>
-    </figure>
+</figure>
 
-    <section class="cs-tldr reveal" style="--d:400ms" aria-label="Summary">
-      <h2>The whole thing, in six lines</h2>
-      <ol>
-        <li><p>As AAVA grew, each product team designed on its own: <b>different patterns, duplicated components</b>, drifting spacing and type, slower handoff.</p></li>
-        <li><p>Play+ started from a principle, not a component: <b>Design That Breathes</b>. Adaptive, intuitive, inclusive, distinct, engaging.</p></li>
-        <li><p>The core move was <b>semantic tokens</b>. A component never names a colour, only a role, and each product maps the role to its own palette.</p></li>
-        <li><p>So <b>one button serves four products in two modes</b>: pink by default, Pulse blue in Console, violet in Product Studio, rose in Experience Studio.</p></li>
-        <li><p>Everything else is tokens too: <b>spacing, radius, elevation, layout, icon sizes</b>, and the glass surfaces Play+ is known for.</p></li>
-        <li><p><b>Governance</b> keeps it one system: a new component is checked against what exists first, and only the lead designer can approve it.</p></li>
-      </ol>
-    </section>
+<dl class="cs-details reveal" style="--d:200ms">
+  <div><dt>Role</dt><dd>Core team member for the architecture, components and tokens, motion and documentation</dd></div>
+  <div><dt>Team</dt><dd>Core design team, with developers and product managers</dd></div>
+  <div><dt>Timeline</dt><dd>Jan 2025 &ndash; present</dd></div>
+  <div><dt>Status</dt><dd>Version 2 developed and in use across the studios.</dd></div>
+</dl>
 
-    <nav class="cs-map reveal" style="--d:480ms" aria-label="What the rest of this page covers">
-      <p class="cs-map__lead">That is the whole system. The rest is how each part was decided, and what it cost.</p>
-      <ol>
-        <li><a href="#s01"><b>The problem</b><span>Why the platform needed one system, and the principle it started from</span><i>2 sections</i></a></li>
-        <li><a href="#s03"><b>Four decisions</b><span>Roles not colours, modes as mappings, one button for every case, foundations as tokens</span><i>4 sections</i></a></li>
-        <li><a href="#s07"><b>Keeping it one system</b><span>Glass with rules, the library, governance, and what I can claim</span><i>4 sections</i></a></li>
-      </ol>
-    </nav>
-  </div>
+<section class="cs-sec" id="overview">
+<h2 class="cs-sec__label reveal">Overview</h2>
+<p class="cs-sec__point reveal">Play+ is the design system under Enterprise Console, APB, Product Studio and the other AAVA studios.</p>
+<ol class="cs-overview reveal">
+  <li><p>As AAVA grew, each product team designed on its own: <b>different patterns, duplicated components</b>, drifting spacing and type, slower handoff.</p></li>
+  <li><p>The core move was <b>semantic tokens</b>. A component never names a colour, only a role, and each product maps the role to its own palette.</p></li>
+  <li><p>So <b>one button serves four products in two modes</b>: pink by default, Pulse blue in Console, violet in Product Studio, rose in Experience Studio.</p></li>
+</ol>
+<div class="cs-unit reveal">
+<span class="cs-unit__label">Scope</span>
+<p>12 brand palettes, light and dark, four to six products</p>
+</div>
 </section>
 
-<section class="cs-sec" id="s01">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Why one system</h2>
-    <p class="cs-sec__lede reveal">Every product team was right about its own screens. Together they made products that did not match.</p>
+<section class="cs-sec" id="problem">
+<h2 class="cs-sec__label reveal">Problem</h2>
+<p class="cs-sec__point reveal">Why one system</p>
+<p class="cs-sec__lede reveal">Every product team was right about its own screens. Together they made products that did not match.</p>
 <div class="cs-unit reveal">
   <p>AAVA grew into a family of products: Console, where agents are built, and the studios for product and experience work alongside it. Each team designed for itself, and each did reasonable work.</p>
   <p>Together it did not hold. The same pattern looked different from product to product, the same component was designed twice, spacing and type drifted, handoff took longer than it should have, and a new designer had to learn every product separately.</p>
   <p><strong>I was on the core team that built Play+ from January 2025</strong>: the architecture, the components and tokens, motion, the documentation, and the working relationship with the developers who build it.</p>
 </div>
 
-
-  </div>
 </section>
-<section class="cs-sec cs-sec--band" id="s02">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">A principle before a component</h2>
-    <p class="cs-sec__lede reveal">We named what the system should feel like before deciding what it should contain.</p>
+
+<section class="cs-sec" id="decisions">
+<h2 class="cs-sec__label reveal">Decisions</h2>
+<p class="cs-sec__point reveal">A principle first, then four decisions: roles not colours, modes as mappings, one button for every case, foundations as tokens.</p>
+
+<div class="cs-sub" id="s02">
+<h3 class="cs-sub__title reveal">A principle before a component</h3>
+<p class="cs-sec__lede reveal">We named what the system should feel like before deciding what it should contain.</p>
 <div class="cs-unit reveal">
   <p>The vision was one design language that lets every product team ship consistently without giving up flexibility. The work ran in four steps:</p>
 </div>
@@ -159,18 +151,16 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 <div class="cs-unit reveal">
   <p>The foundations that came out of it, colour, typography, spacing, radius, elevation, grid, motion, icons and theming, all exist as tokens rather than values typed into a file.</p>
 </div>
+</div>
 
 
-  </div>
-</section>
-<section class="cs-sec" id="s03">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Decision: components ask for roles, not colours</h2>
-    <p class="cs-sec__lede reveal">A button in Play+ does not know it is pink.</p>
+<div class="cs-sub" id="s03">
+<h3 class="cs-sub__title reveal">Components ask for roles, not colours</h3>
+<p class="cs-sec__lede reveal">A button in Play+ does not know it is pink.</p>
 <div class="cs-unit reveal">
   <p>The palette is twelve primary colours, each a full scale from 50 to 900, plus neutrals and the feedback colours. Every product is assigned one of the twelve.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/ds/ds-colours-700.webp 700w, img/ds/ds-colours-1100.webp 1100w, img/ds/ds-colours-1600.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="1185" style="--ar:1600/1185" src="img/ds/ds-colours.jpg" alt="Four of the twelve colour palettes, Purple, Pink, Violet and Deep purple, each from 50 to 900 with hex values." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/ds/ds-colours-700.webp 700w, img/ds/ds-colours-1100.webp 1100w, img/ds/ds-colours-1600.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="1185" style="--w:1600px;--ar:1600/1185" src="img/ds/ds-colours.jpg" alt="Four of the twelve colour palettes, Purple, Pink, Violet and Deep purple, each from 50 to 900 with hex values." loading="lazy" decoding="async"></picture>
   <figcaption>Four of the twelve palettes, each a full scale from 50 to 900.</figcaption>
 </figure>
 </div>
@@ -178,7 +168,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <p><strong>The decision that made the system work was a layer between those palettes and the components.</strong></p>
   <p>Components reference semantic tokens, roles like Brand/Primary/500, never a palette directly, and each product maps the roles to its own: pink by default, Pulse blue for Console, violet for Product Studio, rose for Experience Studio.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/ds/ds-semantic-700.webp 700w, img/ds/ds-semantic-1100.webp 1100w, img/ds/ds-semantic-1600.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="814" style="--ar:1600/814" src="img/ds/ds-semantic.jpg" alt="The semantic token table: Brand Primary 50 to 900, mapped to Global Pink, Console Pulse blue, Product Violet and Experience Rose." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/ds/ds-semantic-700.webp 700w, img/ds/ds-semantic-1100.webp 1100w, img/ds/ds-semantic-1600.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="814" style="--w:1600px;--ar:1600/814" src="img/ds/ds-semantic.jpg" alt="The semantic token table: Brand Primary 50 to 900, mapped to Global Pink, Console Pulse blue, Product Violet and Experience Rose." loading="lazy" decoding="async"></picture>
   <figcaption>The semantic layer: one role, four palettes.</figcaption>
 </figure>
 </div>
@@ -216,41 +206,36 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <p>An extra layer to learn: the colour on screen is not the colour the component asks for, and a role is harder to reason about than a hex value.</p>
   <p>The payoff is that a new product is a mapping, not a fork.</p>
 </div>
+</div>
 
 
-
-
-  </div>
-</section>
-<section class="cs-sec cs-sec--band" id="s04">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Decision: dark mode is a mapping, not a second library</h2>
-    <p class="cs-sec__lede reveal">Light and dark share every component. Only the mapping underneath changes.</p>
+<div class="cs-sub" id="s04">
+<h3 class="cs-sub__title reveal">Dark mode is a mapping, not a second library</h3>
+<p class="cs-sec__lede reveal">Light and dark share every component. Only the mapping underneath changes.</p>
 <div class="cs-unit reveal">
   <p>Each palette runs as a synchronised pair of scales: the dark scale is the light one reversed, so Pink 50 in light is what Pink 900 takes in dark.</p>
   <p>Because components point at semantic tokens, switching mode swaps the mapping under them and nothing else.</p>
   <p>The test was a real screen. Console&rsquo;s agent creation page, one of the densest in the platform, runs in both modes from the same components, with no dark variant of anything.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/ds/ds-agent-modes-700.webp 700w, img/ds/ds-agent-modes-1100.webp 1100w, img/ds/ds-agent-modes-1600.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="569" style="--ar:1600/569" src="img/ds/ds-agent-modes.jpg" alt="Console&rsquo;s agent creation page in light mode and in dark mode, side by side." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/ds/ds-agent-modes-700.webp 700w, img/ds/ds-agent-modes-1100.webp 1100w, img/ds/ds-agent-modes-1600.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="569" style="--w:1600px;--ar:1600/569" src="img/ds/ds-agent-modes.jpg" alt="Console&rsquo;s agent creation page in light mode and in dark mode, side by side." loading="lazy" decoding="async"></picture>
   <figcaption>Console&rsquo;s agent creation page, light and dark, from one component library.</figcaption>
 </figure>
 </div>
 
-
 <div class="cs-duo reveal">
-  <figure><picture><source type="image/webp" srcset="img/ds/ds-modes-700.webp 700w, img/ds/ds-modes-1100.webp 1100w, img/ds/ds-modes-1600.webp 1600w" sizes="(min-width:900px) 544px, 92vw"><img width="1600" height="1351" style="--ar:1600/1351" src="img/ds/ds-modes.jpg" alt="The Pink scale in light and dark: P-50 to P-900, where the dark column is the light column reversed." loading="lazy" decoding="async"></picture><figcaption>Pink in both modes: the dark scale is the light one, reversed.</figcaption></figure>
-  <figure><picture><source type="image/webp" srcset="img/ds/ds-button-themes-700.webp 700w, img/ds/ds-button-themes-1100.webp 1100w" sizes="(min-width:900px) 544px, 92vw"><img width="1520" height="1340" style="--ar:1520/1340" src="img/ds/ds-button-themes.jpg" alt="The primary, secondary, tertiary and disabled button in the default theme and three products, in light mode and dark mode." loading="lazy" decoding="async"></picture><figcaption>The button across four products and both modes.</figcaption></figure>
+  <figure><picture><source type="image/webp" srcset="img/ds/ds-modes-700.webp 700w, img/ds/ds-modes-1100.webp 1100w, img/ds/ds-modes-1600.webp 1600w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1600" height="1351" style="--w:1600px;--ar:1600/1351" src="img/ds/ds-modes.jpg" alt="The Pink scale in light and dark: P-50 to P-900, where the dark column is the light column reversed." loading="lazy" decoding="async"></picture><figcaption>Pink in both modes: the dark scale is the light one, reversed.</figcaption></figure>
+  <figure><picture><source type="image/webp" srcset="img/ds/ds-button-themes-700.webp 700w, img/ds/ds-button-themes-1100.webp 1100w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1520" height="1340" style="--w:1520px;--ar:1520/1340" src="img/ds/ds-button-themes.jpg" alt="The primary, secondary, tertiary and disabled button in the default theme and three products, in light mode and dark mode." loading="lazy" decoding="async"></picture><figcaption>The button across four products and both modes.</figcaption></figure>
 </div>
-  </div>
-</section>
-<section class="cs-sec" id="s05">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Decision: one button for every case</h2>
-    <p class="cs-sec__lede reveal">The most-used component is where a system either holds or splinters.</p>
+</div>
+
+
+<div class="cs-sub" id="s05">
+<h3 class="cs-sub__title reveal">One button for every case</h3>
+<p class="cs-sec__lede reveal">The most-used component is where a system either holds or splinters.</p>
 <div class="cs-unit reveal">
   <p>The button carries four types, nine states, a pill or square shape, five sizes and four icon placements. The label and the icon are properties, not variants.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/ds/ds-button-props-700.webp 700w, img/ds/ds-button-props-1100.webp 1100w, img/ds/ds-button-props-1600.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="770" style="--ar:1600/770" src="img/ds/ds-button-props.jpg" alt="The button&rsquo;s token table (padding, typography, radius, heights) next to its Figma properties panel: type, state, pill, size, icon, label." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/ds/ds-button-props-700.webp 700w, img/ds/ds-button-props-1100.webp 1100w, img/ds/ds-button-props-1600.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="770" style="--w:1600px;--ar:1600/770" src="img/ds/ds-button-props.jpg" alt="The button&rsquo;s token table (padding, typography, radius, heights) next to its Figma properties panel: type, state, pill, size, icon, label." loading="lazy" decoding="async"></picture>
   <figcaption>The button&rsquo;s properties, and the tokens its dimensions come from.</figcaption>
 </figure>
 </div>
@@ -262,14 +247,12 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <b>What it cost</b>
   <p>A component this large is slow to change. Adding a state means checking it against every type, size, product and mode, which is exactly the kind of change the review process exists to catch.</p>
 </div>
+</div>
 
 
-  </div>
-</section>
-<section class="cs-sec cs-sec--band" id="s06">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">The foundations, as tokens</h2>
-    <p class="cs-sec__lede reveal">A value that gets typed will drift. So nothing is typed.</p>
+<div class="cs-sub" id="s06">
+<h3 class="cs-sub__title reveal">The foundations, as tokens</h3>
+<p class="cs-sec__lede reveal">A value that gets typed will drift. So nothing is typed.</p>
 <div class="cs-unit reveal">
   <p>Every foundation is a named scale, and the scales are small on purpose. The values below are the system's own, drawn at their real proportions.</p>
   <p>Typography has three families with three jobs: PP Neue Machina for display, Mulish for headings, Inter for body and captions.</p>
@@ -277,7 +260,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 
 <div class="ds-spec reveal">
   <section class="ds-spec__card">
-    <h3>Spacing</h3>
+    <h4>Spacing</h4>
     <ul class="ds-bars">
       <li><code>space-1</code><i style="--v:4"></i><span>4</span></li>
       <li><code>space-2</code><i style="--v:6"></i><span>6</span></li>
@@ -293,7 +276,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
     </ul>
   </section>
   <section class="ds-spec__card">
-    <h3>Radius</h3>
+    <h4>Radius</h4>
     <ul class="ds-radii">
       <li><i style="--rad:8px"></i><code>radius-sm</code><span>8</span></li>
       <li><i style="--rad:12px"></i><code>radius-md</code><span>12</span></li>
@@ -301,7 +284,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
       <li><i style="--rad:9999px"></i><code>radius-pill</code><span>9999</span></li>
       <li><i style="--rad:50%"></i><code>circle</code><span>50%</span></li>
     </ul>
-    <h3>Elevation</h3>
+    <h4>Elevation</h4>
     <table class="ds-mini"><caption class="vh">Shadow tokens: y offset, blur and spread in pixels, x is always 0</caption>
       <thead><tr><th scope="col">Level</th><th scope="col">Y</th><th scope="col">Blur</th><th scope="col">Spread</th></tr></thead>
       <tbody>
@@ -313,34 +296,39 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
     </table>
   </section>
   <section class="ds-spec__card">
-    <h3>Type</h3>
+    <h4>Type</h4>
     <dl class="ds-type">
-      <div><dt>PP Neue Machina</dt><dd>Display &middot; 64/76, 48/56, 36/40</dd></div>
-      <div><dt>Mulish</dt><dd>Headings &middot; H1 36/40</dd></div>
-      <div><dt>Inter</dt><dd>Body 18 to 20 &middot; captions 14/20</dd></div>
+      <div><dt>PP Neue Machina</dt><dd>Display: 64/76, 48/56, 36/40</dd></div>
+      <div><dt>Mulish</dt><dd>Headings: H1 36/40</dd></div>
+      <div><dt>Inter</dt><dd>Body 18 to 20, captions 14/20</dd></div>
     </dl>
-    <h3>Layout</h3>
+    <h4>Layout</h4>
     <dl class="ds-type">
-      <div><dt>Breakpoints</dt><dd>320 &middot; 767 &middot; 1280 &middot; 1440 &middot; 1920</dd></div>
+      <div><dt>Breakpoints</dt><dd>320, 767, 1280, 1440, 1920</dd></div>
       <div><dt>Gutter, margins</dt><dd>space-7, and space-9 on desktop</dd></div>
-      <div><dt>Icons</dt><dd>Lucide at 16 &middot; 20 &middot; 24 &middot; 32</dd></div>
+      <div><dt>Icons</dt><dd>Lucide at 16, 20, 24, 32</dd></div>
     </dl>
   </section>
 </div>
 <div class="cs-duo reveal">
-  <figure><picture><source type="image/webp" srcset="img/ds/ds-type-700.webp 700w, img/ds/ds-type-1100.webp 1100w, img/ds/ds-type-1600.webp 1600w" sizes="(min-width:900px) 544px, 92vw"><img width="1600" height="997" style="--ar:1600/997" src="img/ds/ds-type.jpg" alt="The type specimen: PP Neue Machina display sizes, Mulish headings, and Inter body and caption styles with sizes and line heights." loading="lazy" decoding="async"></picture><figcaption>The type scale: display, headings, body and captions.</figcaption></figure>
-  <figure><picture><source type="image/webp" srcset="img/ds/ds-layout-700.webp 700w, img/ds/ds-layout-1100.webp 1100w, img/ds/ds-layout-1600.webp 1600w" sizes="(min-width:900px) 544px, 92vw"><img width="1600" height="864" style="--ar:1600/864" src="img/ds/ds-layout.jpg" alt="Layout grids at desktop 1920, tablet 767, mobile 440 and desktop 1440, beside the Lucide icon set at five sizes." loading="lazy" decoding="async"></picture><figcaption>Grids at four widths, and the icon sizes.</figcaption></figure>
+  <figure><picture><source type="image/webp" srcset="img/ds/ds-type-700.webp 700w, img/ds/ds-type-1100.webp 1100w, img/ds/ds-type-1600.webp 1600w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1600" height="997" style="--w:1600px;--ar:1600/997" src="img/ds/ds-type.jpg" alt="The type specimen: PP Neue Machina display sizes, Mulish headings, and Inter body and caption styles with sizes and line heights." loading="lazy" decoding="async"></picture><figcaption>The type scale: display, headings, body and captions.</figcaption></figure>
+  <figure><picture><source type="image/webp" srcset="img/ds/ds-layout-700.webp 700w, img/ds/ds-layout-1100.webp 1100w, img/ds/ds-layout-1600.webp 1600w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1600" height="864" style="--w:1600px;--ar:1600/864" src="img/ds/ds-layout.jpg" alt="Layout grids at desktop 1920, tablet 767, mobile 440 and desktop 1440, beside the Lucide icon set at five sizes." loading="lazy" decoding="async"></picture><figcaption>Grids at four widths, and the icon sizes.</figcaption></figure>
 </div>
-  </div>
+</div>
+
 </section>
-<section class="cs-sec" id="s07">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Glass, with rules</h2>
-    <p class="cs-sec__lede reveal">The glass look only works if every layer on a screen is the same glass.</p>
+
+<section class="cs-sec" id="final-design">
+<h2 class="cs-sec__label reveal">Final design</h2>
+<p class="cs-sec__point reveal">Keeping it one system: glass with rules, the library, and governance.</p>
+
+<div class="cs-sub" id="s07">
+<h3 class="cs-sub__title reveal">Glass, with rules</h3>
+<p class="cs-sec__lede reveal">The glass look only works if every layer on a screen is the same glass.</p>
 <div class="cs-unit reveal">
   <p>Translucent surfaces are the most recognisable thing about Play+, and the easiest to get wrong: two designers each picking an opacity produce two kinds of glass on one screen, and the depth stops reading as depth.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/ds/ds-glass-700.webp 700w, img/ds/ds-glass-1100.webp 1100w, img/ds/ds-glass-1600.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="570" style="--ar:1600/570" src="img/ds/ds-glass.jpg" alt="Console&rsquo;s home built on glass surfaces, beside two studies of frosted glass panels over light and dark backgrounds." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/ds/ds-glass-700.webp 700w, img/ds/ds-glass-1100.webp 1100w, img/ds/ds-glass-1600.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="570" style="--w:1600px;--ar:1600/570" src="img/ds/ds-glass.jpg" alt="Console&rsquo;s home built on glass surfaces, beside two studies of frosted glass panels over light and dark backgrounds." loading="lazy" decoding="async"></picture>
   <figcaption>Glass in use on Console&rsquo;s home, and the surface studies behind it.</figcaption>
 </figure>
 </div>
@@ -348,37 +336,34 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   <p>So surfaces are tokens too: a ladder of translucent fills for each mode, Surface Dark 1 to 10 and Surface White 1 to 10.</p>
   <p>Depth comes from picking a rung, not mixing a colour, so the frosted look moves between themes and products without being redrawn.</p>
   <figure class="cs-fig reveal">
-  <picture><source type="image/webp" srcset="img/ds/ds-surface-700.webp 700w, img/ds/ds-surface-1100.webp 1100w, img/ds/ds-surface-1600.webp 1600w" sizes="(min-width:1360px) 1112px, 92vw"><img width="1600" height="860" style="--ar:1600/860" src="img/ds/ds-surface.jpg" alt="The surface token tables: Surface Dark and Surface White, 1 to 10, with their fill and opacity." loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="img/ds/ds-surface-700.webp 700w, img/ds/ds-surface-1100.webp 1100w, img/ds/ds-surface-1600.webp 1600w" sizes="(min-width:1100px) 790px, 92vw"><img width="1600" height="860" style="--w:1600px;--ar:1600/860" src="img/ds/ds-surface.jpg" alt="The surface token tables: Surface Dark and Surface White, 1 to 10, with their fill and opacity." loading="lazy" decoding="async"></picture>
   <figcaption>The surface ladder, dark and light.</figcaption>
 </figure>
 </div>
+</div>
 
 
-
-  </div>
-</section>
-<section class="cs-sec cs-sec--band" id="s08">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">The library</h2>
-    <p class="cs-sec__lede reveal">Built from the same tokens, the components look like one family without trying.</p>
+<div class="cs-sub" id="s08">
+<h3 class="cs-sub__title reveal">The library</h3>
+<p class="cs-sec__lede reveal">Built from the same tokens, the components look like one family without trying.</p>
 <div class="cs-unit reveal">
   <p>Beyond the button: alerts, sliders, radio groups, toggles, badges, accordions, hyperlinks, spinners, text fields in every state, and tooltips. Each is themed by the same tokens and documented with its usage.</p>
 </div>
 
 <div class="cs-duo reveal">
-  <figure><picture><source type="image/webp" srcset="img/ds/ds-buttons-alerts-700.webp 700w, img/ds/ds-buttons-alerts-1100.webp 1100w, img/ds/ds-buttons-alerts-1600.webp 1600w" sizes="(min-width:900px) 544px, 92vw"><img width="1600" height="835" style="--ar:1600/835" src="img/ds/ds-buttons-alerts.jpg" alt="The button matrix across types, states and sizes, and alerts in success, warning, error and information at three sizes." loading="lazy" decoding="async"></picture><figcaption>Buttons and alerts.</figcaption></figure>
-  <figure><picture><source type="image/webp" srcset="img/ds/ds-controls-700.webp 700w, img/ds/ds-controls-1100.webp 1100w, img/ds/ds-controls-1600.webp 1600w" sizes="(min-width:900px) 544px, 92vw"><img width="1600" height="777" style="--ar:1600/777" src="img/ds/ds-controls.jpg" alt="Sliders at several values, radio groups, toggles and badges." loading="lazy" decoding="async"></picture><figcaption>Sliders, radio groups, toggles and badges.</figcaption></figure>
+  <figure><picture><source type="image/webp" srcset="img/ds/ds-buttons-alerts-700.webp 700w, img/ds/ds-buttons-alerts-1100.webp 1100w, img/ds/ds-buttons-alerts-1600.webp 1600w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1600" height="835" style="--w:1600px;--ar:1600/835" src="img/ds/ds-buttons-alerts.jpg" alt="The button matrix across types, states and sizes, and alerts in success, warning, error and information at three sizes." loading="lazy" decoding="async"></picture><figcaption>Buttons and alerts.</figcaption></figure>
+  <figure><picture><source type="image/webp" srcset="img/ds/ds-controls-700.webp 700w, img/ds/ds-controls-1100.webp 1100w, img/ds/ds-controls-1600.webp 1600w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1600" height="777" style="--w:1600px;--ar:1600/777" src="img/ds/ds-controls.jpg" alt="Sliders at several values, radio groups, toggles and badges." loading="lazy" decoding="async"></picture><figcaption>Sliders, radio groups, toggles and badges.</figcaption></figure>
 </div>
 <div class="cs-duo reveal">
-  <figure><picture><source type="image/webp" srcset="img/ds/ds-accordion-700.webp 700w, img/ds/ds-accordion-1100.webp 1100w, img/ds/ds-accordion-1600.webp 1600w" sizes="(min-width:900px) 544px, 92vw"><img width="1600" height="888" style="--ar:1600/888" src="img/ds/ds-accordion.jpg" alt="Accordions open and closed at three sizes, hyperlinks, and spinners." loading="lazy" decoding="async"></picture><figcaption>Accordions, links and spinners.</figcaption></figure>
-  <figure><picture><source type="image/webp" srcset="img/ds/ds-textfield-700.webp 700w, img/ds/ds-textfield-1100.webp 1100w, img/ds/ds-textfield-1600.webp 1600w" sizes="(min-width:900px) 544px, 92vw"><img width="1600" height="856" style="--ar:1600/856" src="img/ds/ds-textfield.jpg" alt="Text fields in every state and size, and tooltips." loading="lazy" decoding="async"></picture><figcaption>Text fields and tooltips.</figcaption></figure>
+  <figure><picture><source type="image/webp" srcset="img/ds/ds-accordion-700.webp 700w, img/ds/ds-accordion-1100.webp 1100w, img/ds/ds-accordion-1600.webp 1600w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1600" height="888" style="--w:1600px;--ar:1600/888" src="img/ds/ds-accordion.jpg" alt="Accordions open and closed at three sizes, hyperlinks, and spinners." loading="lazy" decoding="async"></picture><figcaption>Accordions, links and spinners.</figcaption></figure>
+  <figure><picture><source type="image/webp" srcset="img/ds/ds-textfield-700.webp 700w, img/ds/ds-textfield-1100.webp 1100w, img/ds/ds-textfield-1600.webp 1600w" sizes="(min-width:1100px) 400px, (min-width:900px) 46vw, 92vw"><img width="1600" height="856" style="--w:1600px;--ar:1600/856" src="img/ds/ds-textfield.jpg" alt="Text fields in every state and size, and tooltips." loading="lazy" decoding="async"></picture><figcaption>Text fields and tooltips.</figcaption></figure>
 </div>
-  </div>
-</section>
-<section class="cs-sec" id="s09">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Governance</h2>
-    <p class="cs-sec__lede reveal">A shared library stays shared only if adding to it takes more than a whim.</p>
+</div>
+
+
+<div class="cs-sub" id="s09">
+<h3 class="cs-sub__title reveal">Governance</h3>
+<p class="cs-sec__lede reveal">A shared library stays shared only if adding to it takes more than a whim.</p>
 <div class="cs-unit reveal">
   <p>New components come through one route. The request is checked against the library first: if something similar exists, the need becomes a variant of it; if not, it is audited against the system's tokens, theming and foundations.</p>
   <p>Changes are made on a versioned duplicate, V.01 onward, never on the original. The lead UX designer approves, and only after that is the component documented and published to the library.</p>
@@ -430,21 +415,25 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
       </svg>
       <figcaption id="dgcap">Two routes in, one out. Anything close to an existing component becomes part of it. Anything genuinely new is audited against the system before the lead approves it, and it only reaches the library once it is documented.</figcaption>
     </figure>
-  </div>
+</div>
+
 </section>
-<section class="cs-sec cs-sec--band" id="s10">
-  <div class="container">
-    <h2 class="cs-sec__title reveal">Where it stands</h2>
-    <p class="cs-sec__lede reveal">Version 2 is built and in use. I can show its structure, not a speed-up figure.</p>
+
+<section class="cs-sec" id="impact">
+<h2 class="cs-sec__label reveal">Impact</h2>
+<p class="cs-sec__point reveal">Where it stands</p>
+<p class="cs-sec__lede reveal">Version 2 is built and in use. I can show its structure, not a speed-up figure.</p>
 <div class="cs-unit reveal">
   <p>Version 2 is in use across four to six products, Console and the studios among them.</p>
   <p>What I can point to is structural: <strong>no product-specific component variants</strong>, one library serving light and dark, and a route every new component goes through.</p>
   <p>I don't have a measured before-and-after for design or development time, and I would rather say so than estimate one.</p>
 </div>
 
-
-  </div>
 </section>
+
+</div>
+</div>
+
 <section class="cs-next reveal" aria-label="Next case study">
   <div class="container">
     <a href="case-study.html">
@@ -478,7 +467,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
 <footer class="footer">
   <div class="container footer__inner">
     <span>&copy; 2026 Akash Raj</span>
-    <span>Designed by me &middot; built with AI</span>
+    <span>Designed by me, built with AI</span>
     <a href="#top">Back to top &uarr;</a>
   </div>
 </footer>
@@ -508,7 +497,7 @@ if ('serviceWorker' in navigator) addEventListener('load', () => navigator.servi
   sync();
 })();
 </script>
-<script src="motion.js?v=30"></script>
+<script src="motion.js?v=32"></script>
 <script type="module" src="sound.js?v=3"></script>
 </body>
 </html>
