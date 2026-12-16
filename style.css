@@ -2030,3 +2030,34 @@ html:has(.cs-lightbox[open]){ overflow:hidden; }
 .cs-layout .cs-side img[style*="--w"]{
   width:min(100%, var(--w), calc(min(72vh, 640px) * var(--ar))); max-height:none;
 }
+
+/* ===================================================================
+   SMALL TEXT ON THE TWO-COLUMN CASE STUDY PAGES
+   Every label here was IBM Plex Mono in capitals spaced far apart, with
+   middle dots between the items of a line. Repeated on every block, that
+   reads as generated rather than designed. Labels now use Sora, the body
+   face, in small capitals with only slight spacing, and lines of facts
+   are written as sentences. Scoped to .cs-page while the other pages are
+   still on the old type.
+   =================================================================== */
+.cs-page .cs-info__type,
+.cs-page .cs-details dt,
+.cs-page .cs-sec__label,
+.cs-page .cs-unit__label,
+.cs-page .cs-note b,
+.cs-page .cs-next__kicker,
+.cs-page .cs-index a{
+  font-family:var(--sans); font-size:var(--fs-2); font-weight:500; letter-spacing:.06em;
+}
+.cs-page .cs-sub__n{ font-family:var(--sans); font-size:var(--fs-2); font-weight:500; letter-spacing:.02em; }
+.cs-page .cs-index a{ color:var(--t-low); }
+.cs-page .cs-index a:hover,
+.cs-page .cs-index a.is-here{ color:var(--t-hi); }
+.cs-page .cs-details dd{ font-size:var(--fs-5); font-weight:400; }
+.cs-page .chip{ font-family:var(--sans); font-size:var(--fs-2); letter-spacing:0; }
+.cs-page .sketch figcaption{ font-family:var(--sans); letter-spacing:0; }
+.cs-page .sketch text{ font-family:var(--sans); letter-spacing:0; }
+.cs-page .sketch .t-lab{ letter-spacing:.06em; }
+.cs-page .cs-zoom::after,
+.cs-page .sketch::after{ font-family:var(--sans); letter-spacing:.06em; }
+.cs-page .footer{ font-family:var(--sans); font-size:var(--fs-3); }
